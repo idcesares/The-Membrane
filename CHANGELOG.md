@@ -7,6 +7,10 @@ Versioning follows semantic conventions: breaking token renames or removals incr
 
 ## [Unreleased]
 
+## [3.3.0] — 2026-12-26
+
+Every component now grows from a root, something a person does, and all seven roots can be played with. The library gains Figure and radio pills. Classes, tokens and behaviors keep their names, so existing 3.x integrations need no markup changes. The chosen pill tab looks different: it is now teal.
+
 ### Added
 
 - **Gather has a page of its own.** [Gather](examples/root-gather.html), the last of the seven roots, starts with a guard on one side and the rain on the other. In Portuguese they are *guarda* and *chuva*. Bring them together and they become an umbrella, *guarda-chuva*. Seven questions change what being close does. The distance can change what things are, make room for whoever arrives, have a line that holds the water, say who is with whom, make two pictures one, remember they were once one or pull one toward the other. They combine into 128 distances. The Layout, Card and Divider guides now tell their root and ask questions of their own.
@@ -25,6 +29,15 @@ Versioning follows semantic conventions: breaking token renames or removals incr
 ### Changed
 
 - **The showcase gave up two specimens to make room.** The motion study and its breathing preview stay in the [visual language page](examples/visual-language.html#motion-study), where they started. The progress specimen went, since the gallery already shows each of its parts.
+- **The chosen pill tab is teal.** It was cream on sand, a contrast of about 1.3, so a shadow was the only sign of which view was open. It now uses the teal of the radio pills, at 3:1 or more against its track in both themes, and the build checks that. Its label has a knob of its own, `--mp-tabs-fg-on-selected`. If you override `--mp-tabs-bg-selected`, check the label on your color too. The chosen pill also shows in forced colors now, where it used to disappear. Underline tabs are unchanged.
+- **People can take it back.** The brand voice names the ability to undo a choice, and no pattern said when to offer it. [Let people take it back](docs/patterns/states-and-recovery.md#let-people-take-it-back) does: offer undo when the action can be put back exactly, and ask first when it can't.
+- **The review rubric shows what a miss looks like.** Each check in the [rubric](docs/composition/rubric.md) gains an example of failing it, because a miss is often easier to recognize than a success.
+- **Agents check the spacing too.** The specification asked them to validate principles, color, type and components, and skipped spacing. Section 4 is now on that list.
+- The README figures count 36 components, and the social card says The Membrane.
+
+### Fixed
+
+- **Two references said more than their sources do.** The component guide credited Atlassian with weighing the cost of an interruption, which its page doesn't discuss. The loading guide cited Fluent beside a 300ms threshold, and Fluent waits a full second. Both now say which part is Membrane's own choice.
 
 ## [3.2.0] — 2026-12-23
 
@@ -33,7 +46,7 @@ The system is now called The Membrane, and it lives at `idcesares/The-Membrane`.
 ### Changed
 
 - **The name is The Membrane.** Titles, docs, generated file headers, `llms.txt`, the manifest and token `name` fields, the showcase and the reference pages say The Membrane. The showcase JSON-LD keeps "The Membrane Palette" as an alternate name.
-- **The repository is `idcesares/The-Membrane`, and the package is `@idcesares/the-membrane`.** Every CDN snippet in the README, docs, examples, `llms.txt`, the manifest and the reference pages loads from `cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.2.0/membrane.css` and its sibling files. GitHub redirects the old repository address, and jsDelivr serves identical files under both names, so pages pinned to `The-Membrane-Palette@3.x` keep working. The package was never published to npm. A git dependency can keep its old key until it moves to this release; from `v3.2.0` on, `package.json` names the package `@idcesares/the-membrane`.
+- **The repository is `idcesares/The-Membrane`, and the package is `@idcesares/the-membrane`.** Every CDN snippet in the README, docs, examples, `llms.txt`, the manifest and the reference pages loads `membrane.css` and its sibling files from `cdn.jsdelivr.net/gh/idcesares/The-Membrane`, pinned to `3.2.0`. GitHub redirects the old repository address, and jsDelivr serves identical files under both names, so pages pinned to `The-Membrane-Palette@3.x` keep working. The package was never published to npm. A git dependency can keep its old key until it moves to this release; from `v3.2.0` on, `package.json` names the package `@idcesares/the-membrane`.
 - **The generated-piece checker accepts both CDN prefixes**, so pieces written before the rename still pass, and `npm run test:build` fails if a doc teaches the old address.
 - **Unchanged on purpose:** `membrane-palette.dcesares.dev`, the `mp-*` classes, the `--mp-*` knobs, `data-mp-*` hooks and `window.MembranePalette.toast()`.
 - The social card source reads "The Membrane"; `showcase/assets/idcesares-social-design-system-og.png` still shows the old name until `npm run render:social` is run and the PNG committed.

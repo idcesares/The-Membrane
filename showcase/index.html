@@ -19,7 +19,7 @@
   <meta property="og:image" content="https://membrane-palette.dcesares.dev/assets/idcesares-social-design-system-og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="The Membrane Palette. A design system for writing, images and software, with a strip of six brand colors.">
+  <meta property="og:image:alt" content="The Membrane. A design system for writing, images and software, with a strip of six brand colors.">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://membrane-palette.dcesares.dev/assets/idcesares-social-design-system-og.png">
@@ -153,7 +153,7 @@
     <section class="mp-container hero" id="top">
       <div class="opening">
         <div>
-          <p class="label hero__edition">The Membrane · v3.2.0</p>
+          <p class="label hero__edition">The Membrane · v3.3.0</p>
           <h1>Membrane</h1>
           <p class="hero__lede">Isaac D’Césares’ design system for writing, images and software.</p>
           <p class="hero__detail">Which details of a walk belong on a map? Make your choices and see how they shape a print.</p>
@@ -658,15 +658,15 @@
         </div>
         <figure class="mp-code-block hero__install" data-theme="dark">
           <figcaption class="mp-code-block__header">
-            <span>Install v3.2.0</span>
+            <span>Install v3.3.0</span>
             <button class="mp-button gallery-copy" type="button" data-variant="ghost" data-size="sm" aria-live="polite">Copy install snippet</button>
           </figcaption>
           <pre tabindex="0"><code>&lt;<span class="mp-syntax-keyword">link</span> <span class="mp-syntax-function">rel</span>=<span class="mp-syntax-string">"stylesheet"</span>
-  <span class="mp-syntax-function">href</span>=<span class="mp-syntax-string">"https://cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.2.0/membrane.css"</span>&gt;
+  <span class="mp-syntax-function">href</span>=<span class="mp-syntax-string">"https://cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.3.0/membrane.css"</span>&gt;
 
 <span class="mp-syntax-comment">&lt;!-- Required for Tabs, Menu, Combobox, and Toast --&gt;</span>
 &lt;<span class="mp-syntax-keyword">script</span>
-  <span class="mp-syntax-function">src</span>=<span class="mp-syntax-string">"https://cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.2.0/components/membrane.js"</span>
+  <span class="mp-syntax-function">src</span>=<span class="mp-syntax-string">"https://cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.3.0/components/membrane.js"</span>
   <span class="mp-syntax-function">defer</span>&gt;&lt;/<span class="mp-syntax-keyword">script</span>&gt;</code></pre>
         </figure>
       </div>
@@ -6915,11 +6915,21 @@
                 <tr>
                   <th scope="row"><a class="mp-link" href="../reference/tabs.html#contrast">Tabs</a></th>
                   <td>selected pill tab label</td>
-                  <td><code>--mp-tabs-fg-selected</code></td>
+                  <td><code>--mp-tabs-fg-on-selected</code></td>
                   <td><code>--mp-tabs-bg-selected</code></td>
-                  <td data-align="end">13.93:1</td>
-                  <td data-align="end">14.48:1</td>
-                  <td data-align="end">7.0:1</td>
+                  <td data-align="end">5.51:1</td>
+                  <td data-align="end">6.45:1</td>
+                  <td data-align="end">4.5:1</td>
+                  <td><span class="mp-badge" data-tone="success">Pass</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="mp-link" href="../reference/tabs.html#contrast">Tabs</a></th>
+                  <td>selected pill tab vs track</td>
+                  <td><code>--mp-tabs-bg-selected</code></td>
+                  <td><code>--mp-tabs-track</code></td>
+                  <td data-align="end">4.04:1</td>
+                  <td data-align="end">5.06:1</td>
+                  <td data-align="end">3.0:1</td>
                   <td><span class="mp-badge" data-tone="success">Pass</span></td>
                 </tr>
                 <tr>

@@ -1,15 +1,15 @@
 {
   "name": "The Membrane",
-  "version": "3.2.0",
+  "version": "3.3.0",
   "generated": "Do not edit — produced by scripts/build-components.mjs from components/*/",
   "install": {
-    "allInOne": "<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.2.0/membrane.css\">",
-    "behaviors": "<script src=\"https://cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.2.0/components/membrane.js\" defer></script>",
+    "allInOne": "<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.3.0/membrane.css\">",
+    "behaviors": "<script src=\"https://cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.3.0/components/membrane.js\" defer></script>",
     "split": [
-      "https://cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.2.0/fonts/fonts.css",
-      "https://cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.2.0/tokens/design-tokens.css",
-      "https://cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.2.0/tokens/base.css",
-      "https://cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.2.0/components/membrane-components.css"
+      "https://cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.3.0/fonts/fonts.css",
+      "https://cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.3.0/tokens/design-tokens.css",
+      "https://cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.3.0/tokens/base.css",
+      "https://cdn.jsdelivr.net/gh/idcesares/The-Membrane@3.3.0/components/membrane-components.css"
     ]
   },
   "conventions": {
@@ -2723,19 +2723,20 @@
         "--mp-tabs-bg-hover": "var(--color-bg-hover)",
         "--mp-tabs-indicator": "var(--color-action-primary)",
         "--mp-tabs-track": "var(--color-bg-tertiary)",
-        "--mp-tabs-bg-selected": "var(--color-bg-primary)"
+        "--mp-tabs-bg-selected": "var(--color-action-secondary)",
+        "--mp-tabs-fg-on-selected": "var(--color-text-on-accent)"
       },
       "tokensUsed": [
         "--border-default",
         "--border-width-medium",
         "--border-width-thin",
         "--color-action-primary",
+        "--color-action-secondary",
         "--color-bg-hover",
-        "--color-bg-primary",
         "--color-bg-tertiary",
+        "--color-text-on-accent",
         "--color-text-primary",
         "--color-text-secondary",
-        "--elevation-raised",
         "--focus-ring",
         "--focus-ring-offset",
         "--font-sans",
@@ -2834,17 +2835,33 @@
           }
         },
         {
-          "foreground": "--mp-tabs-fg-selected",
+          "foreground": "--mp-tabs-fg-on-selected",
           "background": "--mp-tabs-bg-selected",
-          "minimum": 7,
+          "minimum": 4.5,
           "use": "selected pill tab label",
           "light": {
-            "ratio": 13.93,
+            "ratio": 5.51,
             "context": "default",
             "over": "--color-bg-secondary"
           },
           "dark": {
-            "ratio": 14.48,
+            "ratio": 6.45,
+            "context": "default",
+            "over": "--color-bg-primary"
+          }
+        },
+        {
+          "foreground": "--mp-tabs-bg-selected",
+          "background": "--mp-tabs-track",
+          "minimum": 3,
+          "use": "selected pill tab vs track",
+          "light": {
+            "ratio": 4.04,
+            "context": "default",
+            "over": "--color-bg-primary"
+          },
+          "dark": {
+            "ratio": 5.06,
             "context": "default",
             "over": "--color-bg-primary"
           }

@@ -18,6 +18,7 @@ Start with semantic HTML and the [existing catalog](../../DESIGN-SYSTEM.md#63-ca
 | Switch related views in place | [Tabs](../../components/tabs/README.md) | Use links for separate destinations; show content together when comparison matters. |
 | Reveal optional supporting detail | [Accordion](../../components/accordion/README.md) | Keep required instructions and important errors visible. |
 | Describe an ongoing page/section condition | [Alert](../../components/alert/README.md) | Inline, persistent context belongs near the affected content. |
+| Take back an action | [Undo, or a question first](states-and-recovery.md#let-people-take-it-back) | If it can be put back exactly, do it and offer undo. If it can't, ask first. |
 | Briefly confirm a completed action | [Toast](../../components/toast/README.md) | Supplemental feedback; no focus theft and no sole copy of essential information. |
 | Ask for a consequential decision | [Dialog](../../components/dialog/README.md) | Interrupt only when the decision must happen now; prefer inline task flow for substantial work. |
 | Explain a term or icon briefly | [Tooltip](../../components/tooltip/README.md) | Essential instructions need visible text; tooltip content cannot be the only label. |
@@ -33,4 +34,4 @@ That cost is about adding to the library. A piece made for one moment can [grow 
 
 Follow [accessibility evidence](../accessibility/README.md) alongside API status: `stable` describes the library contract, while user research establishes whether this choice helps people in a particular context. Neither stable nor beta is a usability finding.
 
-Reference: Atlassian's [message design guidance](https://atlassian.design/foundations/content/designing-messages/) connects message purpose, component choice and interruption cost. Membrane's own component contracts remain authoritative.
+Reference: Atlassian's [message design guidance](https://atlassian.design/foundations/content/designing-messages/) maps each kind of message to the components that can carry it. What a message costs in interruption is Membrane's own reading, and its component contracts remain authoritative.

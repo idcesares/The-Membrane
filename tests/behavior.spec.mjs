@@ -362,6 +362,20 @@ test("radio pills wrap inside a narrow page and keep the choice visible in force
   expect(chosen).not.toBe(other);
 });
 
+test("pill tabs: the chosen view and its focus ring stand out from the track, forced colors included", async ({ page, browserName }) => {
+  const chosen = page.locator("#tabs-light"), other = page.locator("#tabs-dark");
+  const fill = tab => tab.evaluate((el) => getComputedStyle(el).backgroundColor);
+  expect(await fill(chosen)).not.toBe(await fill(other));
+  // The ring shares its color with the chosen pill, so it has to sit outside it.
+  await other.click();
+  await page.keyboard.press("Home");
+  await expect(chosen).toBeFocused();
+  expect(await chosen.evaluate((el) => parseFloat(getComputedStyle(el).outlineOffset))).toBeGreaterThan(0);
+  if (browserName !== "chromium") return; // only Chromium emulates forced colors
+  await page.emulateMedia({ forcedColors: "active" });
+  expect(await fill(chosen)).not.toBe(await fill(other));
+});
+
 test("figure: each choice shows its own drawing and sentence, and nothing moves", async ({ page }) => {
   const figure = page.locator("#component-figure .mp-figure").first();
   const visible = () => figure.locator("[data-view]:visible").evaluateAll((nodes) => [...new Set(nodes.map((n) => n.dataset.view))]);
