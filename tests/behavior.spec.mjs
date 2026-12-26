@@ -367,7 +367,10 @@ test("pill tabs: the chosen view and its focus ring stand out from the track, fo
   const fill = tab => tab.evaluate((el) => getComputedStyle(el).backgroundColor);
   expect(await fill(chosen)).not.toBe(await fill(other));
   // The ring shares its color with the chosen pill, so it has to sit outside it.
-  await other.click();
+  // Arrive by keyboard: after a click, WebKit leaves the ring off when a script moves the focus.
+  await chosen.focus();
+  await page.keyboard.press("ArrowRight");
+  await expect(other).toBeFocused();
   await page.keyboard.press("Home");
   await expect(chosen).toBeFocused();
   expect(await chosen.evaluate((el) => parseFloat(getComputedStyle(el).outlineOffset))).toBeGreaterThan(0);
