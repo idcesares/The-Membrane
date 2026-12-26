@@ -91,7 +91,8 @@ _Generated from `tabs.css` by `npm run build:components` — do not edit this se
 | `--mp-tabs-bg-hover` | `var(--color-bg-hover)` |
 | `--mp-tabs-indicator` | `var(--color-action-primary)` |
 | `--mp-tabs-track` | `var(--color-bg-tertiary)` |
-| `--mp-tabs-bg-selected` | `var(--color-bg-primary)` |
+| `--mp-tabs-bg-selected` | `var(--color-action-secondary)` |
+| `--mp-tabs-fg-on-selected` | `var(--color-text-on-accent)` |
 
-**Design tokens consumed** — `--border-default` `--border-width-medium` `--border-width-thin` `--color-action-primary` `--color-bg-hover` `--color-bg-primary` `--color-bg-tertiary` `--color-text-primary` `--color-text-secondary` `--elevation-raised` `--focus-ring` `--focus-ring-offset` `--font-sans` `--radius-full` `--radius-sm` `--size-control-md` `--size-control-sm` `--size-touch-target` `--space-1` `--space-2` `--space-4` `--text-small` `--transition-fast` `--transition-state` `--weight-medium`
+**Design tokens consumed** — `--border-default` `--border-width-medium` `--border-width-thin` `--color-action-primary` `--color-action-secondary` `--color-bg-hover` `--color-bg-tertiary` `--color-text-on-accent` `--color-text-primary` `--color-text-secondary` `--focus-ring` `--focus-ring-offset` `--font-sans` `--radius-full` `--radius-sm` `--size-control-md` `--size-control-sm` `--size-touch-target` `--space-1` `--space-2` `--space-4` `--text-small` `--transition-fast` `--transition-state` `--weight-medium`
 <!-- /GENERATED:API -->

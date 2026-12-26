@@ -1,6 +1,6 @@
 /* ============================================================
    The Membrane — component library
-   Version 3.2.0
+   Version 3.3.0
 
    GENERATED FILE — do not edit by hand.
    Sources:         components/<name>/<name>.css
@@ -2969,7 +2969,8 @@
     --mp-tabs-bg-hover: var(--color-bg-hover);
     --mp-tabs-indicator: var(--color-action-primary);
     --mp-tabs-track: var(--color-bg-tertiary);
-    --mp-tabs-bg-selected: var(--color-bg-primary);
+    --mp-tabs-bg-selected: var(--color-action-secondary);
+    --mp-tabs-fg-on-selected: var(--color-text-on-accent);
 
     display: grid;
     align-content: start;
@@ -2981,7 +2982,10 @@
   .mp-tabs__list {
     display: flex;
     gap: var(--space-1);
+    /* The tabs sit 1px over the rule below them. Without `hidden`, browsers with
+       classic scrollbars give that pixel a vertical scrollbar of its own. */
     overflow-x: auto;
+    overflow-y: hidden;
     border-block-end: var(--border-default);
     scrollbar-width: thin;
   }
@@ -3052,14 +3056,31 @@
     border-radius: var(--radius-full);
   }
 
+  /* The same teal that marks a chosen radio pill, so the open view can be found
+     without reading the shadow around it. */
   .mp-tabs[data-variant="pill"] .mp-tabs__tab[aria-selected="true"] {
     background-color: var(--mp-tabs-bg-selected);
-    box-shadow: var(--elevation-raised);
+    color: var(--mp-tabs-fg-on-selected);
+  }
+
+  /* The ring is teal too, so on the chosen pill it moves out onto the track. */
+  .mp-tabs[data-variant="pill"] .mp-tabs__tab[aria-selected="true"]:focus-visible {
+    outline-offset: var(--border-width-thin);
   }
 
   /* Touch screens: compact pill tabs grow to the 44px touch target. */
   @media (pointer: coarse) {
     .mp-tabs[data-variant="pill"] .mp-tabs__tab { min-height: var(--size-touch-target); }
+  }
+
+  /* Forced colors drop the fill, which was the only sign of the chosen pill. */
+  @media (forced-colors: active) {
+    .mp-tabs[data-variant="pill"] .mp-tabs__list { border: var(--border-width-thin) solid CanvasText; }
+    .mp-tabs[data-variant="pill"] .mp-tabs__tab[aria-selected="true"] {
+      forced-color-adjust: none;
+      background-color: Highlight;
+      color: HighlightText;
+    }
   }
 
   /* ---- Accordion (accordion) -------------------------------- */

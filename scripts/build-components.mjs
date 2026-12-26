@@ -315,7 +315,8 @@ const COMPONENT_GATE = {
     ["--mp-tabs-fg-selected", PAGE, 7.0, "selected tab label", [PAGE, CARD]],
     ["--mp-tabs-indicator", PAGE, 3.0, "selected-tab indicator", [PAGE, CARD]],
     ["--mp-tabs-fg", "--mp-tabs-track", 4.5, "pill tab label"],
-    ["--mp-tabs-fg-selected", "--mp-tabs-bg-selected", 7.0, "selected pill tab label"],
+    ["--mp-tabs-fg-on-selected", "--mp-tabs-bg-selected", 4.5, "selected pill tab label"],
+    ["--mp-tabs-bg-selected", "--mp-tabs-track", 3.0, "selected pill tab vs track"],
   ],
   // The bar is 88% --mp-navbar-bg over the page; measured opaque.
   navbar: [

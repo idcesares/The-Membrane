@@ -1,6 +1,6 @@
 /* ============================================================
    The Membrane — TypeScript types
-   Version 3.2.0
+   Version 3.3.0
 
    GENERATED FILE — do not edit by hand.
    Source:          components/manifest.json (from the component CSS)
@@ -448,9 +448,10 @@ export type MpKnob =
   | "--mp-switch-inset" | "--mp-switch-thumb" | "--mp-switch-travel"
   | "--mp-switch-width" | "--mp-table-cell-padding" | "--mp-table-max-height"
   | "--mp-tabs-bg-hover" | "--mp-tabs-bg-selected" | "--mp-tabs-fg"
-  | "--mp-tabs-fg-hover" | "--mp-tabs-fg-selected" | "--mp-tabs-indicator"
-  | "--mp-tabs-track" | "--mp-tag-bg" | "--mp-tag-fg"
-  | "--mp-toast-accent" | "--mp-toast-title" | "--mp-tooltip-gap";
+  | "--mp-tabs-fg-hover" | "--mp-tabs-fg-on-selected" | "--mp-tabs-fg-selected"
+  | "--mp-tabs-indicator" | "--mp-tabs-track" | "--mp-tag-bg"
+  | "--mp-tag-fg" | "--mp-toast-accent" | "--mp-toast-title"
+  | "--mp-tooltip-gap";
 
 /** A style object that can set knobs and read tokens:
  *  const style: MpStyle = { "--mp-button-bg": "var(--color-action-secondary)" }; */

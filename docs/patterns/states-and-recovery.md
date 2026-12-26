@@ -16,9 +16,24 @@ The [resource explorer](../../examples/resource-explorer.html) uses local illust
 
 ## Match the wait to what is known
 
-Follow [the existing motion and loading contract](../../DESIGN-SYSTEM.md#85-component-recipes): avoid flashing a loader for waits below roughly 300ms; use a spinner for short unknown work, a skeleton when the incoming shape is known and native determinate `progress` when progress is measurable. Keep an appearing loader visible for roughly 500ms to avoid flicker. These are presentation heuristics, not reasons to delay a result or invent progress percentages.
+Follow [the existing motion and loading contract](../../DESIGN-SYSTEM.md#85-component-recipes): avoid flashing a loader for waits below roughly 300ms; use a spinner for short unknown work, a skeleton when the incoming shape is known and native determinate `progress` when progress is measurable. Keep an appearing loader visible for roughly 500ms to avoid flicker. Both numbers are Membrane's own choice, not a measured threshold or a borrowed one: Fluent, for one, shows nothing during the first second. Adjust them when real waits in the product say otherwise. They are not reasons to delay a result or invent progress percentages.
 
 For a longer wait, explain what is happening and make cancellation available when the operation can actually stop. A cancelled visual wait must not later replace the page with an obsolete result. In a real service, explain whether cancellation stops server work or only stops waiting for its response. Use the component's reduced-motion behavior; an animation alone conveys neither status nor progress.
+
+## Let people take it back
+
+Changing your mind is part of using something. Whether to offer undo or ask first depends on one thing: can the action be put back exactly as it was?
+
+| The action | What to do |
+|---|---|
+| Can be put back exactly, such as archiving, removing from a list or clearing filters | Do it at once, say what happened and offer **Undo**. Don't ask beforehand. |
+| Leaves for someone else, such as sending or publishing | Offer to stop it only while the service is really holding it. Say how long that is. After that, it can't be put back. |
+| Can't be put back, such as deleting for good or paying | Ask first in a [Dialog](../../components/dialog/README.md) that names what will be gone. Never offer an undo that can't keep its word. |
+| Is an answer or a setting | Leave the control where it is. Choosing again is the way back. |
+
+An undo puts back more than the item: its place in the order, what was selected and where focus was. Name what it restores ("Undo archive") and announce the result once.
+
+Keep the way back beside the thing that changed until the person moves on. A [Toast](../../components/toast/README.md) can repeat it, but a toast leaves on its own, so it can never be the only route. If someone needs undo often, look again at the action. It may be too easy to press by accident.
 
 ## Announce the outcome, preserve the task
 
@@ -28,4 +43,4 @@ Background filtering should leave focus on the search/filter control. A person c
 
 An error message needs an action that can work. Retry the same operation with retained input, and report repeated failure honestly. Real services must handle uncertain outcomes before retrying a potentially duplicated action. Keep consequential information inline; a transient toast must never be the only record or recovery route.
 
-References: Fluent's [Wait UX](https://fluent2.microsoft.design/wait-ux), Carbon's [empty-state guidance](https://www.carbondesignsystem.com/building-blocks/core/patterns/empty-states) and Atlassian's [message design guidance](https://atlassian.design/foundations/content/designing-messages/). They inform timing, placement and recovery decisions without changing Membrane's component contracts.
+References: Fluent's [Wait UX](https://fluent2.microsoft.design/wait-ux), Carbon's [empty-state guidance](https://www.carbondesignsystem.com/building-blocks/core/patterns/empty-states) and Atlassian's [message design guidance](https://atlassian.design/foundations/content/designing-messages/). They inform placement and recovery decisions without changing Membrane's component contracts. The timing above is Membrane's own.
