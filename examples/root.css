@@ -205,3 +205,31 @@
 .open-star { fill: none; stroke: var(--color-text-secondary); stroke-width: 2.6; stroke-linecap: round; }
 .open-meow { fill: var(--color-human-text); font-family: var(--font-serif); font-size: 18px; font-style: italic; text-anchor: middle; }
 .open-caption { fill: var(--color-text-primary); font-family: var(--font-serif); font-size: 21px; font-weight: 400; text-anchor: middle; }
+
+/* Gather. Either one can be pulled from anywhere in the scene, and whoever is around them can be pressed. */
+.gather-hand { position: absolute; inset: 0; cursor: grab; touch-action: pan-y; }
+.gather-hand:active { cursor: grabbing; }
+.gather-touch button { appearance: none; position: absolute; min-width: 48px; height: 48px; padding: 0; border: 0; border-radius: var(--radius-full); background: transparent; cursor: pointer; transform: translate(-50%, -50%); -webkit-tap-highlight-color: transparent; }
+.gather-touch button[hidden] { display: none; }
+.gather-touch button:focus-visible { outline: var(--focus-ring); }
+.gather-sky { fill: var(--color-bg-secondary); }
+.gather-warm-room { fill: var(--color-human-bg); }
+.gather-cool-room { fill: var(--color-digital-bg); }
+.gather-line { fill: none; stroke: var(--color-text-primary); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.gather-line.gather-frame { stroke-width: 3; }
+.gather-line.gather-paper { fill: var(--color-bg-primary); }
+.gather-line.gather-warm { fill: var(--color-action-primary); }
+.gather-line.gather-cool { fill: var(--color-digital-text); }
+.gather-line.gather-cloud { fill: var(--color-bg-primary); }
+.gather-line.gather-shell { fill: var(--color-warning); }
+.gather-line.gather-bird { fill: var(--color-bg-primary); }
+.gather-line.gather-wire { stroke-width: 1.6; }
+.gather-line.gather-stem { stroke: var(--color-digital-text); }
+.gather-line.gather-pull { stroke: var(--color-human-text); }
+.gather-dot { fill: none; stroke: var(--color-text-primary); stroke-width: 4; stroke-linecap: round; }
+.gather-rain { fill: none; stroke: var(--color-digital-text); stroke-width: 2.6; stroke-linecap: round; }
+.gather-drop { fill: var(--color-digital-text); }
+.gather-puddle { fill: var(--color-digital-text); fill-opacity: 0.35; }
+.gather-divider { fill: none; stroke: var(--color-human-text); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 0.1 9; }
+.gather-thread { fill: none; stroke: var(--color-human-text); stroke-width: 2.6; stroke-linecap: round; }
+.gather-word { fill: var(--color-text-primary); font-family: var(--font-serif); font-size: 21px; font-weight: 400; text-anchor: middle; }

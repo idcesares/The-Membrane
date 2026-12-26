@@ -12,6 +12,14 @@ The system prefers generous spacing (`--space-16`–`--space-24`) over visible l
 
 `data-size` sets the vertical space around the rule: `sm` → `--space-8`, default → `--space-16`, `lg` → `--space-24`.
 
+## The root, and what grows from it
+
+A divider is for a pause between two thoughts, when space alone doesn't say it.
+
+What if the line kept what didn't pass? The rain stops at a dotted line and hangs there in drops. When the two sides meet, the line lies down, becomes the ground under both, and what it kept grows into flowers.
+
+[One distance, 128 ways to cross it](../../examples/root-gather.html) shows how far this root can go.
+
 ## Examples
 
 ### Fading and full
