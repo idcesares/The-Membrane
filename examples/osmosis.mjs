@@ -37,7 +37,7 @@ export function readWord(text) {
 }
 
 /* 2. Cross. Whatever both sides have goes through. What only one side has waits in the middle. */
-const NEAR = 0.075;
+const NEAR = 0.09;
 export function partner(p, other, used) {
   let best = null, top = NEAR;
   for (const q of other.cells) { let d = far(p, q); if (d >= NEAR) continue; d += used.reduce((s, u) => Math.max(s, 0.03 - Math.hypot(u.x - q.x, u.y - q.y) * 0.12), 0); if (d < top) { top = d; best = q; } }
