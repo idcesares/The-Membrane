@@ -30,6 +30,7 @@ test.describe("with reduced motion everything crosses at once", () => {
   });
 
   test("colors cross, and the account agrees with the drawing", async ({ page }) => {
+    await expect(part(page, "through")).toHaveText(/^\d+ threads?, one for each pair of similar colors/);
     const said = await part(page, "through").textContent(), n = Number(said.match(/^(\d+) threads?, one for each pair of similar colors/)[1]);
     expect(n).toBeGreaterThan(5);
     await expect(threads(page)).toHaveCount(n);
@@ -135,6 +136,17 @@ test.describe("with reduced motion everything crosses at once", () => {
       expect(cut).toEqual([]);
     }
   });
+});
+
+test("a photograph that comes back empty is read again", async ({ page }) => {
+  // Safari sometimes paints nothing the first time it draws a decoded image.
+  await page.addInitScript(() => {
+    const real = CanvasRenderingContext2D.prototype.getImageData; let empty = 3;
+    CanvasRenderingContext2D.prototype.getImageData = function (x, y, w, h) { return empty-- > 0 ? new ImageData(w, h) : real.call(this, x, y, w, h); };
+  });
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto(url);
+  await expect(part(page, "through")).toHaveText(/^\d+ threads, one for each pair of similar colors/);
 });
 
 test("the passage can be pulled by hand, and then everything rests", async ({ page }) => {

@@ -14,13 +14,16 @@ const word = () => state.mode === "word";
 const say = text => { if (text !== said) status.textContent = said = text; };
 
 // Read a photograph here, on this device: a small copy with 64 points along its longer side. The original is never changed.
-function read(image) {
+async function read(image, tries = 20) {
   let w = image.naturalWidth, h = image.naturalHeight, source = image;
   const scale = 64 / Math.max(w, h), W = Math.max(1, Math.round(w * scale)), H = Math.max(1, Math.round(h * scale));
   const sheet = (width, height) => { const canvas = document.createElement("canvas"); canvas.width = width; canvas.height = height; const pen = canvas.getContext("2d", { willReadFrequently: true }); pen.drawImage(source, 0, 0, width, height); return [canvas, pen]; };
   while (w > W * 2 || h > H * 2) { w = Math.max(W, Math.ceil(w / 2)); h = Math.max(H, Math.ceil(h / 2)); [source] = sheet(w, h); }
   const data = sheet(W, H)[1].getImageData(0, 0, W, H).data, pixels = new Uint8Array(W * H * 3);
-  for (let i = 0; i < W * H; i++) for (let k = 0; k < 3; k++) pixels[i * 3 + k] = data[i * 4 + k];
+  // Safari can say an image is decoded and still paint nothing the first time. An empty sheet is not a black photograph: look again.
+  if (tries && data.every((value, i) => i % 4 !== 3 || !value)) { await new Promise(done => setTimeout(done, 50)); return read(image, tries - 1); }
+  // Whatever is transparent shows the white of paper.
+  for (let i = 0; i < W * H; i++) for (let k = 0; k < 3; k++) pixels[i * 3 + k] = Math.round(255 + (data[i * 4 + k] - 255) * data[i * 4 + 3] / 255);
   return { src: image.src, alt: image.dataset.mpAlt || image.alt, ratio: image.naturalWidth / image.naturalHeight, material: readPhoto(pixels, W, H) };
 }
 
@@ -133,12 +136,12 @@ all("[data-mp-file]").forEach(input => input.addEventListener("change", async ()
     const image = new Image(); image.dataset.mpAlt = "The photograph you chose.";
     image.src = await new Promise((done, fail) => { const reader = new FileReader(); reader.onload = () => done(reader.result); reader.onerror = fail; reader.readAsDataURL(file); });
     await image.decode();
-    const key = `own-${side}`; library[key] = read(image); state.pick[side] = key; load(); say(`Your photograph is in. ${sum()}`);
+    const key = `own-${side}`; library[key] = await read(image); state.pick[side] = key; load(); say(`Your photograph is in. ${sum()}`);
   } catch { say("That photograph didn’t open. Try a JPG, PNG or WebP."); }
 }));
 
 const thumbs = all('[data-mp-side="0"] img');
-Promise.all(thumbs.map(async image => { await image.decode(); library[image.parentElement.dataset.mpPhoto] = read(image); })).then(() => {
+Promise.all(thumbs.map(async image => { await image.decode(); library[image.parentElement.dataset.mpPhoto] = await read(image); })).then(() => {
   // A browser may restore the choice from an earlier visit.
   state.mode = root.querySelector('[name="osmosis-material"]:checked')?.value || "photo";
   all("[data-mp-js]").forEach(node => { node.hidden = false; });
