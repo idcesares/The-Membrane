@@ -301,7 +301,7 @@ How a change travels from source to CDN, and which checks can stop it:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/figures/idcesares-figure-pipeline-dark.png">
-  <img src="docs/figures/idcesares-figure-pipeline-light.png" alt="Six stages in two lanes: edit sources; build:tokens gate (OKLCH round-trip, 170 contrast checks); build:components gate (token, docs and coverage lints); generated and committed outputs; npm test gate (html-validate, TypeScript, axe, links, keyboard and motion in three engines, 130 visual baselines); CI and ship gate.">
+  <img src="docs/figures/idcesares-figure-pipeline-light.png" alt="Six stages in two lanes: edit sources; build:tokens gate (OKLCH round-trip, 170 contrast checks); build:components gate (token, docs and coverage lints); generated and committed outputs; npm test gate (html-validate, TypeScript, axe, links, keyboard and motion in three engines, 142 visual baselines); CI and ship gate.">
 </picture>
 
 The full assessment behind v2.1, with findings and figures, is in [`docs/AUDIT-2026-10.md`](docs/AUDIT-2026-10.md).
