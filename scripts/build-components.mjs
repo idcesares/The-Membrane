@@ -813,6 +813,7 @@ ${CATEGORIES.map((cat) => components.filter((c) => c.meta.category === cat).map(
 - [Read, a root taken far](examples/root-read.html): one paragraph that stays whole and seven *what ifs* that combine into 128 readings; each word is a button; illustrative text and readers
 - [Follow, a root taken far](examples/root-follow.html): a photograph coming up in a tray, stop and continue at any point and seven *what ifs* that combine into 128 waits; press or keyboard; illustrative photograph and company
 - [Open, a root taken far](examples/root-open.html): a door pulled open by hand, by keyboard or with one button, whoever is behind it and seven *what ifs* that combine into 128 doors; illustrative house
+- [Gather, a root taken far](examples/root-gather.html): a guard and the rain brought together by hand, by keyboard or with one button until they become an umbrella, and seven *what ifs* that combine into 128 distances; illustrative scene
 - [Tailwind v4 theme](tokens/membrane-tailwind.css): mp- utilities mapped onto the semantic tokens
 - [Resolved tokens (JSON)](tokens/tokens.resolved.json): every token's light and dark value as plain hex, for charting libraries and native apps
 - [Live showcase](${SITE}): writing, compositions, installation, the component gallery and token search

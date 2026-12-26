@@ -33,6 +33,14 @@ Six small primitives cover almost every arrangement on a page. Gaps are always a
 
 - Complex, named-area layouts (dashboards with a fixed sidebar) — write a CSS Grid with `grid-template-areas`, still using `--space-*` for gaps.
 
+## The root, and what grows from it
+
+A layout is for showing what belongs together before anyone reads a word. Things that are close are read as one thing. Things that are apart are read as two.
+
+What if distance changed what things are? In Portuguese a *guarda* is a guard and *chuva* is rain. Bring them together and the rain has an umbrella over it, a *guarda-chuva*. What if the arrangement made room for whoever arrived?
+
+[One distance, 128 ways to cross it](../../examples/root-gather.html) shows how far this root can go.
+
 ## Examples
 
 ### Stack and cluster

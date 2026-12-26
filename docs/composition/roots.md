@@ -75,6 +75,8 @@ Layout, Card and Divider.
 - What if distance changed what things are? In Portuguese, *guarda* on its own can be a guard, and *chuva* is rain. Bring the words together and they make an umbrella, *guarda-chuva*.
 - What if the arrangement changed with whoever arrived?
 
+[That distance](../../examples/root-gather.html) is open. Seven questions about what being close does lead to 128 of them.
+
 Space does the work here. Keep the gap inside a group smaller than the gap around it. Equal gaps say that things are equals. A wider one starts a new thought or gives one thing more weight. Try space first, then a line, then a box, and break this whenever the piece has a reason.
 
 ## When the root is enough

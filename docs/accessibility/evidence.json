@@ -438,6 +438,34 @@
       }
     },
     {
+      "id": "root-gather",
+      "reference": "examples/root-gather.html",
+      "automated": {
+        "status": "covered",
+        "tests": [
+          "tests/root-gather.spec.mjs",
+          "tests/a11y.spec.mjs"
+        ],
+        "scope": "A distance crossed by hand or by keyboard: two things apart without JavaScript, the same distance moved by a native slider and by one button, status text for apart, close and together, birds that change sides from one button per group, focus when a group empties and after choosing a version, 44px targets and 200% text at 360px, results with reduced motion, and initial axe scans in both themes.",
+        "lastVerified": null,
+        "result": null,
+        "runEvidence": [],
+        "limitations": "Covered by test code; no dated run record yet. The drawing and the Portuguese words in it are hidden from assistive technology. The slider, the buttons and the status text stand in for them. How announcements read while the slider moves has not been checked with a screen reader."
+      },
+      "manual": {
+        "screenReader": {
+          "status": "not-tested",
+          "lastTested": null,
+          "results": []
+        },
+        "usability": {
+          "status": "not-tested",
+          "lastTested": null,
+          "results": []
+        }
+      }
+    },
+    {
       "id": "passage",
       "reference": "components/tag/README.md",
       "automated": {

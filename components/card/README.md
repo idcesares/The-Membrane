@@ -34,6 +34,14 @@ Media example:
 - `data-tone="passage"` for the one item about what changes between two readings. It works with or without `featured`.
 - `data-variant="flat"` inside an already-raised surface, to avoid card-in-card shadows.
 
+## The root, and what grows from it
+
+A card is for keeping one idea in one place, with everything it needs inside.
+
+What if two cards side by side told something neither could tell alone? A guard stands in one picture and it rains in the other. Close the gap and the frames open into a single picture. What if a card remembered the one it came from?
+
+[One distance, 128 ways to cross it](../../examples/root-gather.html) shows how far this root can go.
+
 ## Examples
 
 ### Standard, featured, digital

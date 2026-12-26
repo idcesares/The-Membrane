@@ -209,6 +209,10 @@
 <ul><li>Any page or panel layout. Reach for these before writing <code>display: flex</code> by hand.</li><li>Step the gap down when you nest. One <code>.mp-stack</code> around a whole page flattens every group, so give each group its own stack with a smaller <code>data-gap</code>.</li><li><code>.mp-grid</code> for card collections: columns appear and collapse based on available width, so it works in sidebars and full-width bands alike.</li></ul>
 <h3 id="guide-when-not-to-use">When not to use</h3>
 <ul><li>Complex, named-area layouts (dashboards with a fixed sidebar) — write a CSS Grid with <code>grid-template-areas</code>, still using <code>--space-*</code> for gaps.</li></ul>
+<h3 id="guide-the-root-and-what-grows-from-it">The root, and what grows from it</h3>
+<p>A layout is for showing what belongs together before anyone reads a word. Things that are close are read as one thing. Things that are apart are read as two.</p>
+<p>What if distance changed what things are? In Portuguese a <em>guarda</em> is a guard and <em>chuva</em> is rain. Bring them together and the rain has an umbrella over it, a <em>guarda-chuva</em>. What if the arrangement made room for whoever arrived?</p>
+<p><a href="https://github.com/idcesares/The-Membrane/blob/master/examples/root-gather.html">One distance, 128 ways to cross it</a> shows how far this root can go.</p>
 <h3 id="guide-accessibility">Accessibility</h3>
 <ul><li>Layout primitives change visual order only through normal document flow — they never reorder content, so reading order and focus order stay aligned.</li><li><code>.mp-visually-hidden</code> content is announced but invisible; it becomes visible if it (or a descendant) receives focus.</li></ul>
   </div>
