@@ -3732,7 +3732,10 @@
   .mp-tabs__list {
     display: flex;
     gap: var(--space-1);
+    /* The tabs sit 1px over the rule below them. Without `hidden`, browsers with
+       classic scrollbars give that pixel a vertical scrollbar of its own. */
     overflow-x: auto;
+    overflow-y: hidden;
     border-block-end: var(--border-default);
     scrollbar-width: thin;
   }

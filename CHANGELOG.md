@@ -38,6 +38,7 @@ Every component now grows from a root, something a person does, and all seven ro
 ### Fixed
 
 - **Two references said more than their sources do.** The component guide credited Atlassian with weighing the cost of an interruption, which its page doesn't discuss. The loading guide cited Fluent beside a 300ms threshold, and Fluent waits a full second. Both now say which part is Membrane's own choice.
+- **Underline tabs no longer carry a tiny vertical scrollbar.** Browsers with classic scrollbars, such as Chrome on Windows, drew one at the end of the row. The row still scrolls sideways when the tabs don't fit.
 
 ## [3.2.0] — 2026-12-23
 

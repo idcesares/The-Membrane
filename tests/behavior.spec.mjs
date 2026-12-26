@@ -376,6 +376,14 @@ test("pill tabs: the chosen view and its focus ring stand out from the track, fo
   expect(await fill(chosen)).not.toBe(await fill(other));
 });
 
+test("underline tabs scroll sideways only", async ({ page }) => {
+  const list = page.locator("#component-tabs .mp-tabs:not([data-variant]) .mp-tabs__list").first();
+  // Classic scrollbars take space, and headless browsers hide them, so read the rule instead of the pixels.
+  expect(await list.evaluate((el) => getComputedStyle(el).overflowY)).toBe("hidden");
+  await list.evaluate((el) => { el.style.width = "8rem"; el.scrollLeft = 40; });
+  expect(await list.evaluate((el) => el.scrollLeft)).toBeGreaterThan(0);
+});
+
 test("figure: each choice shows its own drawing and sentence, and nothing moves", async ({ page }) => {
   const figure = page.locator("#component-figure .mp-figure").first();
   const visible = () => figure.locator("[data-view]:visible").evaluateAll((nodes) => [...new Set(nodes.map((n) => n.dataset.view))]);
