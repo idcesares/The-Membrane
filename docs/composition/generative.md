@@ -12,7 +12,7 @@ Before choosing a form, answer three questions in a sentence each:
 
 1. **What was noticed?** The particular detail, relationship or question that makes this piece worth making. A topic is not enough; "the same route keeps different details when drawn and when mapped" is.
 2. **Who receives it?** The person and what they already know. This decides language (see [Language follows the audience](../../BRAND-VOICE.md#language-follows-the-audience)), density and how much explanation the piece carries.
-3. **What crosses over?** The one detail or decision the receiver should be able to experience for themselves. This is the membrane: the passage between what Isaac notices and what someone else can experience for themselves.
+3. **What crosses over?** The one detail or decision the receiver should be able to experience for themselves. This is the membrane: the passage between what Isaac notices and what someone else can experience for themselves. When two materials meet in the piece, [Osmosis](osmosis.md) shows how what they share can become its form.
 
 For generated HTML, write the idea into the document as `<meta name="membrane-idea" content="…">`. The checker requires it. Then check whether the rendered piece makes that idea the first thing someone sees.
 
