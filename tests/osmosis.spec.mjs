@@ -101,6 +101,9 @@ test.describe("with reduced motion everything crosses at once", () => {
     await file.setInputFiles({ name: "not-a-photo.jpg", mimeType: "image/jpeg", buffer: Buffer.from("hello") });
     await expect(part(page, "status")).toHaveText("That photograph didn’t open. Try a JPG, PNG or WebP.");
     await expect(part(page, "photo-b")).toHaveAttribute("src", /^data:image\/webp/);
+    // Focus stays on the input, and nothing of the browser’s own control shows or widens the page.
+    await file.focus();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
   });
 
   test("the same engine crosses two words", async ({ page }) => {
