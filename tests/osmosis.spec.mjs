@@ -4,6 +4,8 @@ import { fileURLToPath } from "node:url";
 const url = "/examples/osmosis.html";
 const part = (page, name) => page.locator(`#osmosis [data-mp-part="${name}"]`);
 const question = (page, name) => page.locator("#osmosis").getByRole("button", { name });
+// The pill is the label. The radio fills it from behind, so a finger lands on the label.
+const material = (page, name) => page.locator("#osmosis .mp-choice", { hasText: name });
 const threads = page => part(page, "over").locator(".osmosis-thread");
 const own = fileURLToPath(new URL("../showcase/assets/isaac-portrait.webp", import.meta.url));
 
@@ -107,23 +109,24 @@ test.describe("with reduced motion everything crosses at once", () => {
   });
 
   test("the same engine crosses two words", async ({ page }) => {
-    await page.getByRole("radio", { name: "Two words" }).check();
+    await material(page, "Two words").click();
+    await expect(page.getByRole("radio", { name: "Two words" })).toBeChecked();
     await expect(part(page, "through")).toHaveText(/^6 letters that both have: /);
     await expect(part(page, "stay")).toHaveText("Nobody. Everything found a match.");
     await question(page, "sky and moon").click();
     await expect(part(page, "status")).toHaveText("No letter in common. They touch, and nothing crosses.");
     await question(page, "membrana e lembrança").click();
     await expect(part(page, "word-b")).toHaveAttribute("lang", "pt-BR");
-    await page.getByLabel("On one side").fill("river");
-    await page.getByLabel("On the other").fill("rain");
+    await page.getByRole("textbox", { name: "On one side" }).fill("river");
+    await page.getByRole("textbox", { name: "On the other" }).fill("rain");
     await expect(part(page, "through")).toHaveText("2 letters that both have: r and i.");
     await expect(part(page, "word-b")).not.toHaveAttribute("lang", /./);
   });
 
   test("everything that can be pressed keeps its target at 200% text", async ({ page }) => {
-    for (const material of ["Two photographs", "Two words"]) {
+    for (const name of ["Two photographs", "Two words"]) {
       await page.evaluate(() => { document.documentElement.style.fontSize = ""; });
-      await page.getByRole("radio", { name: material }).check();
+      await material(page, name).click();
       const controls = page.locator("#osmosis button:visible, #osmosis label.osmosis-pick:visible");
       expect(await controls.evaluateAll(nodes => nodes.map(node => node.getBoundingClientRect()).filter(box => box.width < 44 || box.height < 44).length)).toBe(0);
       await page.evaluate(() => { document.documentElement.style.fontSize = "200%"; });
