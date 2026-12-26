@@ -14,6 +14,14 @@ For secondary actions that don't deserve permanent space: "Duplicate", "Export",
 - Navigation between pages → links in a [Navbar](../navbar/README.md).
 - Choosing a value for a form → a `<select>` ([Input](../input/README.md)).
 
+## The root, and what grows from it
+
+A menu is for the things you can do that don't need to be in sight all the time. It opens beside what it belongs to and closes on its own.
+
+What if the choices came out of the thing itself? The door opens, and the cat, the umbrella and the ball step out onto the pavement, each one ready to be pressed. They all go back in before it closes.
+
+[One door, 128 ways to open it](../../examples/root-open.html) shows how far this root can go.
+
 ## Examples
 
 ### Actions menu

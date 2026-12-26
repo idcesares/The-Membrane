@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open, the sixth root · The Membrane</title>
+  <link rel="stylesheet" href="../membrane.css">
+  <link rel="stylesheet" href="composition.css">
+  <link rel="stylesheet" href="../showcase/assets/roots.css">
+  <link rel="stylesheet" href="root.css">
+  <script type="module" src="root-open.mjs"></script>
+</head>
+<body class="composition-page root-page">
+  <a class="mp-skip-link" href="#main">Skip to content</a>
+  <header class="composition-header">
+    <div class="mp-container composition-header__inner">
+      <a class="composition-brand" href="../showcase/index.html"><img src="../brand/idcesares-logo-monogram-primary.svg" alt="dc" width="40" height="40"><span class="type-small">The Membrane</span></a>
+      <a class="mp-link type-small" href="../docs/composition/roots.md">Seven roots</a>
+    </div>
+  </header>
+  <main id="main">
+    <div class="mp-container mp-stack" data-gap="8" id="open">
+      <div class="mp-stack" data-gap="3">
+        <h1 class="type-h1">Is anyone home?</h1>
+        <p class="mp-text type-body-lg" data-measure>Pull the door slowly, or open it all at once. Then change your mind about opening.</p>
+        <noscript><p class="mp-text type-small" data-tone="muted">The door needs JavaScript to move. It was left ajar.</p></noscript>
+      </div>
+      <div class="root-universe">
+        <div class="mp-stack" data-gap="4">
+          <div class="root-scene" data-mp-part="stage">
+            <svg data-mp-part="scene" viewBox="0 0 360 420" aria-hidden="true"><path class="open-sky" d="M0 0H360V420H0Z"/><path class="open-ground" d="M0 316H360V420H0Z"/><path class="open-line" d="M0 316H360"/><path class="open-line open-wall" d="M60 316V106H300V316"/><path class="open-line open-roof" d="M40 110L180 30 320 110Z"/><path class="open-body" d="M80 170h26v34H80ZM254 170h26v34h-26Z"/><path class="open-line" d="M80 170h26v34H80ZM254 170h26v34h-26ZM93 170v34M80 187h26M267 170v34M254 187h26"/><clipPath id="open-first-day-gap"><path d="M190.4 128H236V316H190.4Z"/></clipPath><g clip-path="url(#open-first-day-gap)" data-theme="light"><path class="open-base" d="M124 128H236V316H124Z"/><path class="open-room" d="M124 128H236V316H124Z"/><path class="open-floor" d="M124 290H236V316H124Z"/><path class="open-line" d="M124 290H236"/><g opacity="1"><path class="open-line open-body" d="M138 184h26v32h-26Z"/><path class="open-far" d="M142 210l7-11 5 6 4-5 3 10Z"/><path class="open-line" d="M196 128V158"/><path class="open-line open-lamp" d="M184 172l6-14h12l6 14Z"/><circle class="open-glow" cx="196" cy="176" r="4"/></g><g transform="translate(212 310) scale(0.95)" opacity="1"><g opacity="1"><path class="open-tail" d="M18-3c11 1 12-9 7-13"/><path class="open-cat" d="M-15 0c-5-16 2-26 11-29l-4-15 8 7h8l8-7-2 17c9 8 9 18 6 27Z"/><path class="open-eyes" d="M-1-27h.1M8-27h.1"/></g></g><g data-theme="dark" opacity="1"><path class="open-veil" d="M124 128H236V316H124Z"/><g opacity="1"><g transform="translate(212 310) scale(0.95)"><path class="open-eyes" d="M-1-27h.1M8-27h.1"/></g></g></g></g><path class="open-line open-leaf-0" d="M124 128L135.1 126.1L146.1 124.2L157.2 122.4L168.3 120.5L179.3 118.6L190.4 116.7L190.4 327.3L179.3 325.4L168.3 323.5L157.2 321.6L146.1 319.8L135.1 317.9L124 316Z"/><g transform="matrix(0.593 -0.050 0 1 50.5 6.2)"><circle class="open-knob" cx="222" cy="228" r="5"/></g><path class="open-line open-frame" d="M124 316V128H236V316"/><path class="open-line open-wedge" d="M187.4 330l17 0-17-9Z" opacity="1"/><text class="open-caption" x="180" y="408">An eye in the dark.</text></svg>
+            <input class="open-range" data-mp-part="range" type="range" min="0" max="100" value="30" dir="rtl" aria-label="How far the door is open" hidden>
+            <div class="open-touch" data-mp-part="touch" role="group" aria-label="Who came out of the house"></div>
+          </div>
+          <div class="mp-cluster" data-justify="center" hidden><button type="button" class="mp-button" data-variant="secondary" data-mp-part="main">Open</button></div>
+        </div>
+        <section class="mp-stack" data-gap="4" aria-labelledby="open-if" hidden>
+          <h2 class="type-h3" id="open-if">What if the door…</h2>
+          <div class="root-questions" data-mp-part="questions" role="group" aria-labelledby="open-if">
+            <button type="button" class="root-question">let you peek?</button>
+            <button type="button" class="root-question">changed with the hour?</button>
+            <button type="button" class="root-question">let out whoever is inside?</button>
+            <button type="button" class="root-question">kept another door?</button>
+            <button type="button" class="root-question">folded like paper?</button>
+            <button type="button" class="root-question">remembered what you saw?</button>
+            <button type="button" class="root-question">knew you?</button>
+          </div>
+          <p class="mp-text type-body-lg root-status" data-mp-part="status" role="status"></p>
+          <div class="mp-cluster"><button type="button" class="mp-button" data-variant="ghost" data-mp-part="surprise">Open one I didn’t expect</button></div>
+        </section>
+        <section class="mp-stack" data-gap="3" aria-labelledby="open-tree" hidden>
+          <h2 class="type-h3" id="open-tree">They all grow from the same root</h2>
+          <p class="mp-text" data-mp-part="count"></p>
+          <div class="root-scroll"><div class="root-tree" data-mp-part="tree" role="group" aria-labelledby="open-tree"></div></div>
+          <p class="mp-text type-small" data-tone="muted">Choose one to continue from there. The eighth question is yours. The house and whoever lives in it are illustrative.</p>
+        </section>
+      </div>
+      <p class="mp-text">Five components share this root: <a class="mp-link" href="../components/dialog/README.md">Dialog</a>, <a class="mp-link" href="../components/menu/README.md">Menu</a>, <a class="mp-link" href="../components/tabs/README.md">Tabs</a>, <a class="mp-link" href="../components/accordion/README.md">Accordion</a> and <a class="mp-link" href="../components/tooltip/README.md">Tooltip</a>. Start from one of them, or from the question you brought.</p>
+    </div>
+  </main>
+  <footer class="composition-footer"><div class="mp-container composition-header__inner"><p class="type-small">The Membrane · One root, many doors</p><a class="mp-link type-small" href="../docs/composition/generative.md#let-a-component-grow">Let a component grow</a></div></footer>
+</body>
+</html>

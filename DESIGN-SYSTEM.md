@@ -1211,6 +1211,7 @@ Full pages composed from the library live in `examples/` and are linted on every
 | Go | [`examples/root-go.html`](examples/root-go.html) | Another root taken far: a walk on a small map, places as links, a way back and seven *what ifs* about the path; illustrative town |
 | Read | [`examples/root-read.html`](examples/root-read.html) | Another root taken far: one paragraph that stays whole while its words rise, turn into drawings, pile up as a chart or meet another language; illustrative text and readers |
 | Follow | [`examples/root-follow.html`](examples/root-follow.html) | Another root taken far: a photograph coming up in a tray, a wait that can be stopped at any point and seven *what ifs* about waiting; illustrative photograph and company |
+| Open | [`examples/root-open.html`](examples/root-open.html) | Another root taken far: a door that opens as far as it is pulled, whoever is behind it and seven *what ifs* about opening; illustrative house |
 
 Start new pages by copying the closest pattern.
 

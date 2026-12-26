@@ -410,6 +410,34 @@
       }
     },
     {
+      "id": "root-open",
+      "reference": "examples/root-open.html",
+      "automated": {
+        "status": "covered",
+        "tests": [
+          "tests/root-open.spec.mjs",
+          "tests/a11y.spec.mjs"
+        ],
+        "scope": "A door opened little by little: left ajar without JavaScript, the same door moved by a native slider and by one button with the keyboard, status text for closed, ajar and open, whoever came out as buttons only while outside, going back in before it closes, focus after choosing a version, 44px targets and 200% text at 360px, results with reduced motion, and initial axe scans in both themes.",
+        "lastVerified": null,
+        "result": null,
+        "runEvidence": [],
+        "limitations": "Covered by test code; no dated run record yet. The drawing is hidden from assistive technology. The slider, the buttons and the status text stand in for it. How announcements read while the slider moves has not been checked with a screen reader."
+      },
+      "manual": {
+        "screenReader": {
+          "status": "not-tested",
+          "lastTested": null,
+          "results": []
+        },
+        "usability": {
+          "status": "not-tested",
+          "lastTested": null,
+          "results": []
+        }
+      }
+    },
+    {
       "id": "passage",
       "reference": "components/tag/README.md",
       "automated": {
