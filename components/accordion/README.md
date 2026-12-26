@@ -9,6 +9,14 @@ summary: Expandable sections on native <details>/<summary> — no script, keyboa
 
 Native disclosure: the browser handles keyboard, state and find-in-page (closed content is still searchable). Adjacent accordions share borders automatically. Give them the same `name` to make them exclusive (opening one closes the others).
 
+## The root, and what grows from it
+
+An accordion is for a page that is long but doesn't have to be read in one go. Each part says what it holds, and opens where it stands.
+
+What if it folded like paper? The door gathers into pleats, and the edges stay in view to say there is more. What if each fold showed a sliver of what it keeps?
+
+[One door, 128 ways to open it](../../examples/root-open.html) shows how far this root can go.
+
 ## Examples
 
 ### FAQ

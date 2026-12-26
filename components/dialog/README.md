@@ -16,6 +16,14 @@ The native `<dialog>` element opened with `showModal()` traps focus, makes the p
 - **Form**: a `<form method="dialog">` inside closes it on submit.
 - `closedby="any"` also closes on a backdrop click (polyfilled by `membrane.js`).
 
+## The root, and what grows from it
+
+A dialog is for stopping at one thing before going on. It opens over the page, asks what it has to ask, and closes back to where the person was.
+
+What if you could peek before opening? Pull the door a little and there is an eye in the dark. Pull it all the way and the light comes on. What if it opened differently at night?
+
+[One door, 128 ways to open it](../../examples/root-open.html) shows how far this root can go.
+
 ## Examples
 
 ### Confirmation dialog

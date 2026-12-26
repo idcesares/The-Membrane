@@ -14,6 +14,14 @@ Switch between views of related content without leaving the page. The visual sta
 - Navigating between pages → links in a [Navbar](../navbar/README.md).
 - Content users need to compare side by side → show it all.
 
+## The root, and what grows from it
+
+Tabs are for looking at related things one at a time, in the same place. Choosing one never throws the others away.
+
+What if the last one stayed in view behind the new one? A door opens onto a second door, and that one onto a third. What if a closed door kept a chalk drawing of what you saw inside?
+
+[One door, 128 ways to open it](../../examples/root-open.html) shows how far this root can go.
+
 ## Examples
 
 ### Underline tabs

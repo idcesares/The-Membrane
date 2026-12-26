@@ -159,3 +159,46 @@
 .follow-track { fill: none; stroke: var(--color-border-emphasis); stroke-width: 8; stroke-linecap: round; }
 .follow-bar { fill: none; stroke: var(--color-digital-text); stroke-width: 8; stroke-linecap: round; }
 .follow-caption { fill: var(--color-text-primary); font-family: var(--font-serif); font-size: 23px; font-weight: 400; text-anchor: middle; }
+
+/* Open. The slider lies over the door, and whoever comes out can be pressed. */
+.open-range { position: absolute; left: 23.3%; top: 28%; width: 43%; height: 49%; margin: 0; opacity: 0; cursor: grab; touch-action: pan-y; }
+.open-range:active { cursor: grabbing; }
+.root-scene:has(.open-range:focus-visible) { outline: var(--focus-ring); outline-offset: var(--focus-ring-offset); }
+.open-touch button { appearance: none; position: absolute; width: 48px; height: 48px; padding: 0; border: 0; border-radius: var(--radius-full); background: transparent; cursor: pointer; transform: translate(-50%, -50%); -webkit-tap-highlight-color: transparent; }
+.open-touch button[hidden] { display: none; }
+.open-touch button:focus-visible { outline: var(--focus-ring); }
+.open-sky { fill: var(--color-bg-secondary); }
+.open-ground { fill: var(--color-bg-tertiary); }
+.open-line { fill: none; stroke: var(--color-text-primary); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.open-line.open-body { fill: var(--color-bg-primary); }
+.open-line.open-wall { fill: var(--color-bg-primary); }
+.open-line.open-roof { fill: var(--color-human-bg); }
+.open-line.open-frame { stroke-width: 3.4; }
+.open-base, .open-body { fill: var(--color-bg-primary); }
+.open-room { fill: var(--color-human-bg); }
+.open-floor { fill: var(--color-bg-tertiary); }
+.open-veil { fill: var(--color-bg-primary); }
+.open-far { fill: var(--color-digital-text); }
+.open-line.open-lamp { fill: var(--color-warning); }
+.open-glow { fill: var(--color-warning); fill-opacity: 0.35; }
+.open-beam { fill: var(--color-warning); }
+.open-line.open-leaf-0 { fill: var(--color-action-primary); }
+.open-line.open-leaf-1 { fill: var(--color-digital-text); }
+.open-line.open-leaf-2 { fill: var(--color-warning); }
+.open-shade { fill: var(--color-text-primary); fill-opacity: 0.16; }
+.open-knob { fill: var(--color-text-primary); }
+.open-chalk { fill: none; stroke: var(--color-text-on-accent); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.open-line.open-wedge { fill: var(--color-warning); }
+.open-line.open-mat { fill: var(--color-bg-primary); }
+.open-mat-text { fill: var(--color-text-primary); font-family: var(--font-sans); font-size: 14px; font-weight: 600; text-anchor: middle; }
+.open-cat { fill: var(--color-text-primary); }
+.open-tail { fill: none; stroke: var(--color-text-primary); stroke-width: 3.4; stroke-linecap: round; }
+.open-eyes { fill: none; stroke: var(--color-warning); stroke-width: 4.4; stroke-linecap: round; }
+.open-nap { fill: none; stroke: var(--color-warning); stroke-width: 1.8; stroke-linecap: round; }
+.open-line.open-warm { fill: var(--color-action-primary); }
+.open-line.open-cool { fill: var(--color-digital-bg); }
+.open-sun { fill: var(--color-warning); }
+.open-moon { fill: var(--color-warning); }
+.open-star { fill: none; stroke: var(--color-text-secondary); stroke-width: 2.6; stroke-linecap: round; }
+.open-meow { fill: var(--color-human-text); font-family: var(--font-serif); font-size: 18px; font-style: italic; text-anchor: middle; }
+.open-caption { fill: var(--color-text-primary); font-family: var(--font-serif); font-size: 21px; font-weight: 400; text-anchor: middle; }

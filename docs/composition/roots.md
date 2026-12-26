@@ -66,6 +66,8 @@ Dialog, Menu, Tabs, Accordion and Tooltip.
 - What if you could peek before opening? A door stands ajar. Light falls on the floor, and one eye shines in the dark. Then the cat walks out.
 - What if the gap changed with the time of day?
 
+[That house](../../examples/root-open.html) is open. Seven questions about what opening is lead to 128 doors.
+
 ## Gather
 
 Layout, Card and Divider.

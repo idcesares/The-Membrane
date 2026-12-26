@@ -134,6 +134,10 @@
 <p>Switch between views of related content without leaving the page. The visual state is driven entirely by <code>aria-selected</code>, so the markup and what screen readers hear can&#39;t disagree. Load <code>components/membrane.js</code> for behavior (click, Arrow/Home/End keys, RTL); without it, tabs render but don&#39;t switch.</p>
 <h3 id="guide-when-not-to-use">When not to use</h3>
 <ul><li>Navigating between pages → links in a <a href="navbar.html">Navbar</a>.</li><li>Content users need to compare side by side → show it all.</li></ul>
+<h3 id="guide-the-root-and-what-grows-from-it">The root, and what grows from it</h3>
+<p>Tabs are for looking at related things one at a time, in the same place. Choosing one never throws the others away.</p>
+<p>What if the last one stayed in view behind the new one? A door opens onto a second door, and that one onto a third. What if a closed door kept a chalk drawing of what you saw inside?</p>
+<p><a href="https://github.com/idcesares/The-Membrane/blob/master/examples/root-open.html">One door, 128 ways to open it</a> shows how far this root can go.</p>
 <h3 id="guide-accessibility">Accessibility</h3>
 <ul><li>Required wiring: <code>role=&quot;tablist&quot;</code> (with <code>aria-label</code>), <code>role=&quot;tab&quot;</code> + <code>aria-controls</code> + <code>aria-selected</code>, <code>role=&quot;tabpanel&quot;</code> + <code>aria-labelledby</code>; unselected tabs have <code>tabindex=&quot;-1&quot;</code> and their panels <code>hidden</code>.</li><li>Keyboard (via <code>membrane.js</code>): Tab enters the list on the selected tab; ←/→ move and select (mirrored in RTL); Home/End jump; Tab again moves into the panel.</li></ul>
 <p>Manual screen-reader and usability checks have not been recorded for this inventory. See the <a href="https://github.com/idcesares/The-Membrane/blob/master/docs/accessibility/README.md">accessibility evidence</a> for automated coverage, remaining checks and the result-recording protocol.</p>

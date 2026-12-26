@@ -15,6 +15,14 @@ Tooltips add a short, **non-essential** hint to a control — typically to name 
 - Anything the user must read to complete a task → put it in visible text or a [Field](../field/README.md) hint.
 - Interactive content (links, buttons) → use a dialog or a disclosure.
 
+## The root, and what grows from it
+
+A tooltip is for a small hint at the right moment. It never holds something a person can't do without.
+
+What if the hint changed the second time? The doormat says *hi*, then *again?*, then *come in*. By the fourth visit it says the house is yours. What if it stopped appearing once you knew the way?
+
+[One door, 128 ways to open it](../../examples/root-open.html) shows how far this root can go.
+
 ## Examples
 
 ### Top and bottom
