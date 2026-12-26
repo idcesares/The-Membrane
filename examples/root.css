@@ -161,9 +161,8 @@
 .follow-caption { fill: var(--color-text-primary); font-family: var(--font-serif); font-size: 23px; font-weight: 400; text-anchor: middle; }
 
 /* Open. The slider lies over the door, and whoever comes out can be pressed. */
-.open-range { position: absolute; left: 23.3%; top: 28%; width: 43%; height: 49%; margin: 0; opacity: 0; cursor: grab; touch-action: pan-y; }
-.open-range:active { cursor: grabbing; }
-.root-scene:has(.open-range:focus-visible) { outline: var(--focus-ring); outline-offset: var(--focus-ring-offset); }
+.root-scene > .open-range { inset: 28% 33.7% 23% 23.3%; width: 43%; height: 49%; pointer-events: auto; cursor: grab; touch-action: pan-y; }
+.root-scene > .open-range:active { cursor: grabbing; }
 .open-touch button { appearance: none; position: absolute; width: 48px; height: 48px; padding: 0; border: 0; border-radius: var(--radius-full); background: transparent; cursor: pointer; transform: translate(-50%, -50%); -webkit-tap-highlight-color: transparent; }
 .open-touch button[hidden] { display: none; }
 .open-touch button:focus-visible { outline: var(--focus-ring); }

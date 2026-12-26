@@ -47,8 +47,8 @@ test.describe("with reduced motion the door arrives at once", () => {
     await page.keyboard.press("Home");
     await expect(door).toHaveAttribute("aria-valuetext", "closed");
     await expect(part(page, "status")).toHaveText("It closed, and what was inside is still there.");
-    // The hinge is on the left, so pulling left opens it.
-    await page.keyboard.press("ArrowLeft");
+    // Browsers disagree on what the left and right arrows do in a right-to-left slider. Up opens in all of them.
+    await page.keyboard.press("ArrowUp");
     await expect(door).toHaveValue("1");
   });
 
@@ -59,7 +59,7 @@ test.describe("with reduced motion the door arrives at once", () => {
     await main.click();
     await expect(main).toHaveText("Open");
     await part(page, "range").focus();
-    await page.keyboard.press("ArrowLeft");
+    await page.keyboard.press("ArrowUp");
     await expect(part(page, "status")).toHaveText("Open. The light came on, and it was the cat.");
   });
 
