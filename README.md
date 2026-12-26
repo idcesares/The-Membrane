@@ -36,6 +36,8 @@ The same arc becomes a sunset or an umbrella. Compare the [carousel](https://mem
 
 [Take a walk through the showcase](https://membrane-palette.dcesares.dev/#drawings). Choose which details of a sketch belong on the map. Those decisions shape a print you can take away. A photograph, an essay and an interface can each give someone that same freedom to notice and decide.
 
+**Every form begins the same way, by [Osmosis](docs/composition/osmosis.md).** It is the generative engine of Membrane. A question, a material or an idea comes in, and what crosses over becomes the form. [Put two photographs side by side](https://membrane-palette.dcesares.dev/examples/osmosis) and see the drawing they make between them.
+
 [Curiosity → Connection → Possibility](docs/VISION.md) describes the experience. The [overview](docs/README.md) connects each principle to examples, production guidance and technical references.
 
 ## Find what you need
@@ -44,6 +46,7 @@ The same arc becomes a sunset or an umbrella. Compare the [carousel](https://mem
 |---|---|---|
 | A sentence or a caption | [Voice](VOICE.md) | [The same thought in Portuguese and English](VOICE.md#one-voice-at-different-distances) |
 | A collection | [Brand voice](BRAND-VOICE.md#the-structure-of-a-collection) | [A drawing, an essay and a tool](examples/starter.html) |
+| A form that comes from its own material | [Osmosis](docs/composition/osmosis.md) | [Two photographs or two words](examples/osmosis.html) |
 | Motion, generative artwork and stillness | [Living Membrane](docs/composition/living.md) | [Make a print](https://membrane-palette.dcesares.dev/#living) · [Watch the films](https://membrane-palette.dcesares.dev/#films) |
 | Social graphics, covers or a business card | [Art direction for agents](docs/composition/art-direction.md) | [Compare the studies](examples/art-direction.html) · [Prepare a brief](https://membrane-palette.dcesares.dev/examples/art-direction.html#pedido) |
 | A photograph, a page or a talk | [Composition](docs/composition/README.md) | [Framing a photograph](docs/composition/creative-latitude.md#personal-photography-and-social-graphics) · [Slides](examples/presentation.html) |

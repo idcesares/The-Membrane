@@ -466,6 +466,34 @@
       }
     },
     {
+      "id": "osmosis",
+      "reference": "examples/osmosis.html",
+      "automated": {
+        "status": "covered",
+        "tests": [
+          "tests/osmosis.spec.mjs",
+          "tests/a11y.spec.mjs"
+        ],
+        "scope": "A drawing made of what two materials share: two whole photographs without JavaScript, the crossing moved by a native slider and by one button, colors called by finger or by keyboard, status text and a written account of what comes in, crosses and waits, a photograph chosen by the visitor and read on the device, two words, 44px targets and 200% text at 360px, results with reduced motion, and initial axe scans in both themes.",
+        "lastVerified": null,
+        "result": null,
+        "runEvidence": [],
+        "limitations": "Covered by test code; no dated run record yet. The drawing is hidden from assistive technology. The photographs’ text alternatives, the status text and the written account stand in for it. Color names are approximate. How announcements read while the slider moves has not been checked with a screen reader."
+      },
+      "manual": {
+        "screenReader": {
+          "status": "not-tested",
+          "lastTested": null,
+          "results": []
+        },
+        "usability": {
+          "status": "not-tested",
+          "lastTested": null,
+          "results": []
+        }
+      }
+    },
+    {
       "id": "passage",
       "reference": "components/tag/README.md",
       "automated": {

@@ -14,7 +14,7 @@ The questions are places to start. Join two of them, bring your own, or grow fro
 | [Open](#open) | Reveals and closes | Whatever opens also closes, and nothing is lost in between. |
 | [Gather](#gather) | Puts together what belongs together | Space says it before any line or box. |
 
-Under all seven is the passage from one thing into another. Look for it first. In each example below, something turns into something else and the person watches it happen.
+Under all seven is the passage from one thing into another. Look for it first. In each example below, something turns into something else and the person watches it happen. That passage is [Osmosis](osmosis.md), the engine every form here comes from. A root and a question are one of the things that can go into it.
 
 ## Act
 
