@@ -161,8 +161,12 @@
 .follow-caption { fill: var(--color-text-primary); font-family: var(--font-serif); font-size: 23px; font-weight: 400; text-anchor: middle; }
 
 /* Open. The slider lies over the door, and whoever comes out can be pressed. */
-.root-scene > .open-range { inset: 28% 33.7% 23% 23.3%; width: 43%; height: 49%; pointer-events: auto; cursor: grab; touch-action: pan-y; }
+.root-scene > .open-range { inset: 28% 33.7% 23% 23.3%; width: 43%; height: 49%; appearance: none; pointer-events: auto; cursor: grab; touch-action: pan-y; }
 .root-scene > .open-range:active { cursor: grabbing; }
+/* The handle is as tall as the door, because on some phones a slider only moves when its handle is held. */
+.open-range::-webkit-slider-runnable-track { height: 100%; }
+.open-range::-webkit-slider-thumb { appearance: none; width: 4rem; height: 100%; }
+.open-range::-moz-range-thumb { width: 4rem; height: 100%; border: 0; }
 .open-touch button { appearance: none; position: absolute; width: 48px; height: 48px; padding: 0; border: 0; border-radius: var(--radius-full); background: transparent; cursor: pointer; transform: translate(-50%, -50%); -webkit-tap-highlight-color: transparent; }
 .open-touch button[hidden] { display: none; }
 .open-touch button:focus-visible { outline: var(--focus-ring); }
