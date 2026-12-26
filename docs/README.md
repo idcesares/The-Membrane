@@ -19,6 +19,7 @@ Use [Voice](../VOICE.md) for a sentence, a caption or an essay. [Brand voice](..
 - **Photos, posts and print.** Compare [three treatments of one photograph](../examples/art-direction.html#feed), then read [Art direction](composition/art-direction.md) for Stories, carousels, covers and cards.
 - **Motion.** [Watch two films](../showcase/index.html#films). [Living Membrane](composition/living.md) covers authored time, reader control and the moment to preserve in a still.
 - **A component that becomes something else.** Start from its root and ask *what if*. [One button](composition/generative.md#let-a-component-grow) shows how far that can go, and there are [six more roots](composition/roots.md) to begin from.
+- **A form that comes from the material.** [Osmosis](composition/osmosis.md) is the engine Membrane generates with. [Put two photographs side by side](../examples/osmosis.html) and what they share becomes the drawing between them.
 - **Pages and talks.** Choose a [composition](composition/README.md), explore [creative latitude](composition/creative-latitude.md) and [review the result](composition/rubric.md) at its intended size.
 
 ## Build an interface

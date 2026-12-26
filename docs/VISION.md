@@ -34,6 +34,8 @@ Every component grows from a **root**, which is something a person does. Pressin
 
 Past the root there are questions. *What if the button remembered?* Answer with a working piece and let that piece ask the next question. Two agents given the same request can arrive at different places, and someone who knows the work should feel at home in both. [Let a component grow](composition/generative.md#let-a-component-grow) shows one root opening.
 
+What takes a root to its universes is **[Osmosis](composition/osmosis.md)**, the generative engine of Membrane. A question, a material or an idea comes in, something crosses over and a form begins. A button that remembers, a drawing between two photographs and a piece an agent composes on the spot all start this way.
+
 ## Where this came from
 
 Seven studies, made in December 2026, tested the principle before it became guidance. They are closed, not maintained, and stay inspectable in the repository history at commit [`113db3b`](https://github.com/idcesares/The-Membrane/tree/113db3b/experiments/membrane-3) (branch `archive/membrane-3-studies`). Nothing below depends on opening them.

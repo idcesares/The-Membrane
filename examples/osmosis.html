@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Osmosis, how a form begins · The Membrane</title>
+  <link rel="stylesheet" href="../membrane.css">
+  <link rel="stylesheet" href="composition.css">
+  <link rel="stylesheet" href="../showcase/assets/roots.css">
+  <link rel="stylesheet" href="osmosis.css">
+  <script type="module" src="osmosis-page.mjs"></script>
+</head>
+<body class="composition-page osmosis-page">
+  <a class="mp-skip-link" href="#main">Skip to content</a>
+  <header class="composition-header">
+    <div class="mp-container composition-header__inner">
+      <a class="composition-brand" href="../showcase/index.html"><img src="../brand/idcesares-logo-monogram-primary.svg" alt="dc" width="40" height="40"><span class="type-small">The Membrane</span></a>
+      <a class="mp-link type-small" href="../docs/composition/osmosis.md">How it works</a>
+    </div>
+  </header>
+  <main id="main">
+    <div class="mp-container mp-stack" data-gap="8" id="osmosis">
+      <div class="mp-stack" data-gap="3">
+        <h1 class="type-h1">Osmosis</h1>
+        <p class="mp-text type-body-lg" data-measure>Put one thing beside another. What they have in common crosses over and becomes a drawing.</p>
+        <noscript><p class="mp-text type-small" data-tone="muted">The drawing between them needs JavaScript. The two photographs are here, whole.</p></noscript>
+      </div>
+      <div class="mp-stack" data-gap="4">
+        <fieldset class="mp-fieldset" data-mp-js hidden>
+          <legend class="mp-visually-hidden">What comes in</legend>
+          <div class="mp-choice-group">
+            <label class="mp-choice"><input class="mp-radio" type="radio" name="osmosis-material" value="photo" checked> Two photographs</label>
+            <label class="mp-choice"><input class="mp-radio" type="radio" name="osmosis-material" value="word"> Two words</label>
+          </div>
+        </fieldset>
+        <div class="osmosis-stage" data-mp-part="stage">
+          <svg data-mp-part="under" aria-hidden="true"></svg>
+          <img data-mp-part="photo-a" src="../brand/art-direction/idcesares-photo-awning.webp" alt="A cobbled street with an orange awning at the far end, a red car and four people seen from behind." width="575" height="1024">
+          <img data-mp-part="photo-b" src="../brand/art-direction/idcesares-photo-stones.webp" alt="The same street from the ground: large stones in front and one person walking far away." width="575" height="1024">
+          <span class="osmosis-word" data-mp-part="word-a" hidden></span>
+          <span class="osmosis-word" data-mp-part="word-b" hidden></span>
+          <svg data-mp-part="over" aria-hidden="true"></svg>
+          <button type="button" class="osmosis-touch" data-mp-part="touch-a" aria-label="Call a color from the first photograph" data-mp-js hidden></button>
+          <button type="button" class="osmosis-touch" data-mp-part="touch-b" aria-label="Call a color from the second photograph" data-mp-js hidden></button>
+          <input class="osmosis-range" data-mp-part="range" type="range" min="0" max="100" step="5" value="0" aria-label="How far one photograph crosses into the other" data-mp-js hidden>
+          <div class="osmosis-hand" data-mp-part="hand"></div>
+        </div>
+        <p class="mp-text type-body-lg osmosis-status" data-mp-part="status" role="status" data-mp-js hidden>Press a photograph to call a color. Pull the middle to either side.</p>
+        <div class="mp-cluster" data-mp-js hidden>
+          <button type="button" class="mp-button" data-variant="secondary" data-mp-part="main">Separate them</button>
+          <button type="button" class="mp-button" data-variant="ghost" data-mp-part="swap">Change places</button>
+          <button type="button" class="mp-button" data-variant="ghost" data-mp-part="clear" hidden>Show every thread</button>
+        </div>
+      </div>
+      <div class="osmosis-columns" data-mp-js hidden>
+        <div class="mp-stack" data-gap="6">
+          <section class="mp-stack" data-gap="4" aria-labelledby="osmosis-if">
+            <h2 class="type-h3" id="osmosis-if">What if…</h2>
+            <div class="root-questions" role="group" aria-labelledby="osmosis-if" data-mp-for="photo">
+              <button type="button" class="root-question" data-mp-ask="0" aria-pressed="true" data-mp-on="The colors both photographs have are crossing again." data-mp-off="Every color stayed in its own photograph.">color crossed over?</button>
+              <button type="button" class="root-question" data-mp-ask="3" aria-pressed="true" data-mp-on="Colors without a match come in and stop before the other side." data-mp-off="Colors without a match left the scene.">whoever has no match showed up?</button>
+              <button type="button" class="root-question" data-mp-ask="1" aria-pressed="false" data-mp-on="Light pushes the membrane. At each height, the brighter photograph takes more room." data-mp-off="The membrane went back to the middle.">light pushed the membrane?</button>
+              <button type="button" class="root-question" data-mp-ask="2" aria-pressed="false" data-mp-on="Light and dark became lines of relief that run from one photograph into the other." data-mp-off="The lines of relief are gone.">the relief went on across?</button>
+              <button type="button" class="root-question" data-mp-ask="4" aria-pressed="false" data-mp-on="Each mat took the most present color of the other photograph." data-mp-off="The mats are the color of paper again.">each mat took the other’s color?</button>
+            </div>
+            <div class="root-questions" role="group" aria-labelledby="osmosis-if" data-mp-for="word" hidden>
+              <button type="button" class="root-question" data-mp-ask="0" aria-pressed="true" data-mp-on="The letters both words have are crossing again." data-mp-off="Every letter stayed in its own word.">shared letters crossed over?</button>
+              <button type="button" class="root-question" data-mp-ask="3" aria-pressed="true" data-mp-on="Letters without a match come in and stop before the other side." data-mp-off="Letters without a match left the scene.">whoever has no match showed up?</button>
+              <button type="button" class="root-question" data-mp-ask="4" aria-pressed="false" data-mp-on="Each word rests on the other’s color." data-mp-off="The words are on paper again.">each word took the other’s color?</button>
+            </div>
+          </section>
+          <section class="mp-stack" data-gap="4" aria-labelledby="osmosis-in">
+            <h2 class="type-h3" id="osmosis-in">What comes in</h2>
+            <div class="mp-stack" data-gap="4" data-mp-for="photo">
+            <div class="mp-stack" data-gap="2" role="group" aria-labelledby="osmosis-side-0">
+              <p class="mp-text" id="osmosis-side-0"><strong>On one side</strong></p>
+              <div class="osmosis-picks">
+                <button type="button" class="osmosis-pick" data-mp-side="0" data-mp-photo="awning" aria-pressed="true" aria-label="Street with an awning"><img src="../brand/art-direction/idcesares-photo-awning.webp" alt="" data-mp-alt="A cobbled street with an orange awning at the far end, a red car and four people seen from behind."></button>
+                <button type="button" class="osmosis-pick" data-mp-side="0" data-mp-photo="stones" aria-pressed="false" aria-label="The street from the ground"><img src="../brand/art-direction/idcesares-photo-stones.webp" alt="" data-mp-alt="The same street from the ground: large stones in front and one person walking far away."></button>
+                <button type="button" class="osmosis-pick" data-mp-side="0" data-mp-photo="portrait" aria-pressed="false" aria-label="Portrait of Isaac"><img src="../showcase/assets/isaac-portrait.webp" alt="" data-mp-alt="Isaac D’Césares smiling with his arms crossed, in a burgundy T-shirt, in front of a net and trees."></button>
+                <label class="osmosis-pick osmosis-own"><input class="mp-visually-hidden" type="file" accept="image/*" data-mp-file="0" aria-label="Your photo, on one side">Your photo</label>
+              </div>
+            </div>
+            <div class="mp-stack" data-gap="2" role="group" aria-labelledby="osmosis-side-1">
+              <p class="mp-text" id="osmosis-side-1"><strong>On the other</strong></p>
+              <div class="osmosis-picks">
+                <button type="button" class="osmosis-pick" data-mp-side="1" data-mp-photo="awning" aria-pressed="false" aria-label="Street with an awning"><img src="../brand/art-direction/idcesares-photo-awning.webp" alt=""></button>
+                <button type="button" class="osmosis-pick" data-mp-side="1" data-mp-photo="stones" aria-pressed="true" aria-label="The street from the ground"><img src="../brand/art-direction/idcesares-photo-stones.webp" alt=""></button>
+                <button type="button" class="osmosis-pick" data-mp-side="1" data-mp-photo="portrait" aria-pressed="false" aria-label="Portrait of Isaac"><img src="../showcase/assets/isaac-portrait.webp" alt=""></button>
+                <label class="osmosis-pick osmosis-own"><input class="mp-visually-hidden" type="file" accept="image/*" data-mp-file="1" aria-label="Your photo, on the other">Your photo</label>
+              </div>
+            </div>
+              <p class="mp-text type-small" data-tone="muted">Your photos are read on this device. Nothing is sent.</p>
+            </div>
+            <div class="mp-stack" data-gap="4" data-mp-for="word" hidden>
+              <div class="mp-grid" data-min="sm" data-gap="4">
+                <div class="mp-field"><label class="mp-field__label" for="osmosis-word-a">On one side</label><input class="mp-input" id="osmosis-word-a" data-mp-part="in-a" type="text" value="listen" maxlength="16" autocomplete="off" spellcheck="false"></div>
+                <div class="mp-field"><label class="mp-field__label" for="osmosis-word-b">On the other</label><input class="mp-input" id="osmosis-word-b" data-mp-part="in-b" type="text" value="silent" maxlength="16" autocomplete="off" spellcheck="false"></div>
+              </div>
+              <div class="mp-cluster">
+                <button type="button" class="mp-button" data-variant="ghost" data-mp-words="sun|rain">sun and rain</button>
+                <button type="button" class="mp-button" data-variant="ghost" data-mp-words="membrana|lembrança" lang="pt-BR">membrana e lembrança</button>
+                <button type="button" class="mp-button" data-variant="ghost" data-mp-words="sky|moon">sky and moon</button>
+              </div>
+            </div>
+          </section>
+        </div>
+        <section class="mp-stack" data-gap="4" aria-labelledby="osmosis-now">
+          <h2 class="type-h3" id="osmosis-now">The engine, right now</h2>
+          <dl class="osmosis-engine">
+            <div><dt>Comes in</dt><dd data-mp-part="in"></dd></div>
+            <div><dt>Crosses</dt><dd data-mp-part="through"></dd></div>
+            <div><dt>Waits</dt><dd data-mp-part="stay"></dd></div>
+            <div><dt>Never changes</dt><dd data-mp-part="same"></dd></div>
+          </dl>
+        </section>
+      </div>
+      <p class="mp-text">Photographs and words are two things that can come in. A question from one of the <a class="mp-link" href="../docs/composition/roots.md">seven roots</a> is another, and so is an idea you bring to an <a class="mp-link" href="../docs/composition/generative.md">agent</a>.</p>
+    </div>
+  </main>
+  <footer class="composition-footer"><div class="mp-container composition-header__inner"><p class="type-small">The Membrane · Something crosses, and a form begins</p><a class="mp-link type-small" href="../docs/composition/osmosis.md">Osmosis, the guide</a></div></footer>
+</body>
+</html>

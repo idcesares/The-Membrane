@@ -1,0 +1,46 @@
+/* Osmosis. The page uses the Membrane colors. The threads take theirs from the photographs. */
+.osmosis-page [hidden] { display: none; }
+.osmosis-page main { padding-block: var(--space-8) var(--space-16); }
+.osmosis-page .mp-button { white-space: normal; }
+.osmosis-stage { position: relative; display: flex; justify-content: center; gap: var(--space-8); width: 100%; }
+.osmosis-stage > img { display: block; min-width: 0; height: auto; max-width: min(40%, 20rem); align-self: start; }
+.osmosis-stage[data-ready] { display: block; }
+.osmosis-stage[data-ready] > img { position: absolute; max-width: none; }
+.osmosis-stage[data-material="word"] { max-width: 42rem; margin-inline: auto; }
+.osmosis-stage > svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.osmosis-word { position: absolute; font-family: var(--font-serif); white-space: pre; letter-spacing: 0; }
+.osmosis-touch { appearance: none; position: absolute; margin: 0; padding: 0; border: 0; background: transparent; cursor: crosshair; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.osmosis-hand { position: absolute; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.osmosis-hand:active { cursor: grabbing; }
+/* The slider covers the drawing for the keyboard and screen readers. The hand uses the passage itself. */
+.osmosis-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; pointer-events: none; }
+.osmosis-touch:focus-visible, .osmosis-range:focus-visible + .osmosis-hand, .osmosis-pick:focus-visible, .osmosis-pick:has(:focus-visible) { outline: var(--focus-ring); outline-offset: var(--focus-ring-offset); }
+.osmosis-page .osmosis-status { min-height: 2lh; }
+.osmosis-columns { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-8); align-items: start; }
+.osmosis-picks { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.osmosis-pick { appearance: none; position: relative; box-sizing: border-box; width: 4.25rem; height: 4.25rem; padding: 3px; border: var(--border-width-medium) solid var(--color-border-emphasis); border-radius: var(--radius-lg); background: var(--color-bg-elevated); cursor: pointer; }
+.osmosis-pick img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.osmosis-pick[aria-pressed="true"], .osmosis-pick[data-chosen] { border: 4px solid var(--color-human-text); padding: 1px; }
+.osmosis-own { display: grid; place-items: center; border-style: dashed; color: var(--color-human-text); font: var(--weight-semibold) var(--text-small)/1.2 var(--font-sans); text-align: center; }
+.osmosis-engine { display: grid; gap: var(--space-4); margin: 0; }
+.osmosis-engine > div { padding-inline-start: var(--space-4); border-inline-start: 3px solid var(--color-human-text); }
+.osmosis-engine dt { color: var(--color-human-text); font-weight: var(--weight-semibold); }
+.osmosis-engine dd { margin: 0; min-height: 2lh; }
+@media (width >= 48rem) {
+  .osmosis-columns { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--space-12); }
+  .osmosis-page .osmosis-status { min-height: 1lh; }
+}
+
+/* The drawing. */
+.osmosis-mat { fill: var(--color-bg-elevated); }
+.osmosis-thread { fill: none; stroke-linecap: butt; }
+.osmosis-edge { fill: none; stroke: var(--color-text-primary); stroke-opacity: 0.28; }
+.osmosis-halo { fill: none; stroke: var(--color-text-primary); }
+.osmosis-seam { fill: none; stroke: var(--color-text-primary); stroke-width: 1.6; stroke-dasharray: 1 5; stroke-linecap: round; }
+.osmosis-relief { fill: none; stroke: var(--color-text-primary); stroke-width: 1.1; stroke-opacity: 0.7; }
+.osmosis-hang { fill: none; stroke-width: 1.4; }
+.osmosis-drop { stroke: var(--color-text-primary); stroke-opacity: 0.35; stroke-width: 0.8; }
+.osmosis-letter { fill: var(--color-text-primary); font-family: var(--font-serif); text-anchor: middle; }
+.osmosis-knot { fill: var(--color-bg-primary); }
+.osmosis-ring-out { fill: none; stroke: var(--color-text-primary); stroke-width: 5; }
+.osmosis-ring { fill: none; stroke: var(--color-bg-primary); stroke-width: 2.4; }

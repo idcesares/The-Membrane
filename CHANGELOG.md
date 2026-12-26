@@ -7,6 +7,11 @@ Versioning follows semantic conventions: breaking token renames or removals incr
 
 ## [Unreleased]
 
+### Added
+
+- **Osmosis, the generative engine of Membrane, has a name and a guide.** A question, a material or an idea comes in, and what crosses over becomes the form. The [guide](docs/composition/osmosis.md) says what can come in, the three steps and what stays the same, and connects the seven roots, the visuals and the pieces agents compose on the spot. The vision, the README and the agent files introduce it.
+- **Two photographs that make a drawing.** On [its first page](examples/osmosis.html), colors that two photographs share cross in threads and draw the space between them. A color without a match stops on the way. Press a photograph to call a color, pull the middle, let light push the membrane or bring photographs of your own, which are read on the device. The same engine crosses the letters of two words. Both photographs stay whole.
+
 ## [3.3.0] — 2026-12-26
 
 Every component now grows from a root, something a person does, and all seven roots can be played with. The library gains Figure and radio pills. Classes, tokens and behaviors keep their names, so existing 3.x integrations need no markup changes. The chosen pill tab looks different: it is now teal.

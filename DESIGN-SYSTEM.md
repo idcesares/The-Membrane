@@ -1214,6 +1214,7 @@ Full pages composed from the library live in `examples/` and are linted on every
 | Follow | [`examples/root-follow.html`](examples/root-follow.html) | Another root taken far: a photograph coming up in a tray, a wait that can be stopped at any point and seven *what ifs* about waiting; illustrative photograph and company |
 | Open | [`examples/root-open.html`](examples/root-open.html) | Another root taken far: a door that opens as far as it is pulled, whoever is behind it and seven *what ifs* about opening; illustrative house |
 | Gather | [`examples/root-gather.html`](examples/root-gather.html) | The last root taken far: two things, the distance between them and seven *what ifs* about being close; two Portuguese words that become a third; illustrative scene |
+| Osmosis | [`examples/osmosis.html`](examples/osmosis.html) | The [generative engine](docs/composition/osmosis.md) at work: two whole photographs, or two words, and the drawing made of what they share; reads a person’s own photographs on their device |
 
 Start new pages by copying the closest pattern.
 
