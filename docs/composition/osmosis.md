@@ -39,6 +39,16 @@ Everything else is open: the form, the color, the rhythm, the medium and how man
 
 Bring your own, from the material in front of you. A pair of photographs may ask for threads. A pair of maps, a season of rain or a list of names may ask for something nobody has drawn yet.
 
+## A film made this way
+
+[One line, all the way through](../../examples/osmosis.html#osmosis-film-title) is what happens when an idea comes in. The idea is that a line never changes, and what comes with it decides what it becomes.
+
+- **What crosses.** One line goes from arc to path, bar and route without ever leaving the frame. A dot falls out of the question and comes back as sea, rain and puddle.
+- **What waits.** The map has no place for the puddle, so it stays outside, where people can see it, until the grid bends and lets it in.
+- **What stays the same.** Every frame depends only on its moment in time, so the same code always makes the same film.
+
+The scene is in [`scripts/motion/one-line`](https://github.com/idcesares/The-Membrane/tree/master/scripts/motion/one-line). Change what comes with the line and it becomes another film.
+
 ## Use the engine
 
 [`osmosis.mjs`](../../examples/osmosis.mjs) knows nothing about the page around it. `readPhoto` and `readWord` turn a material into points. `cross` pairs what is alike and keeps what is left. `draw` returns SVG. For a new material, write another reader and keep the other two steps, or let the material suggest its own crossing.

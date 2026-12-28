@@ -79,7 +79,7 @@ await writeFile(
 );
 const examplePages = (await readdir(path.join(root, "examples"))).filter((f) => f.endsWith(".html")).sort();
 // Source examples point to showcase/index.html; deployment lifts it to /index.html.
-const liftShowcasePaths = (html) => html.replace(/(href|src)="\.\.\/showcase\//g, '$1="../');
+const liftShowcasePaths = (html) => html.replace(/(href|src|poster)="\.\.\/showcase\//g, '$1="../');
 // Keep downloaded standalones independent. Connect the hosted reading experience.
 const reading = html => html.includes('href="living.css"') ? html :
   html.replace("</head>", '  <link rel="stylesheet" href="../examples/living.css">\n</head>');
