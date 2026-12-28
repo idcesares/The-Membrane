@@ -12,6 +12,14 @@ Versioning follows semantic conventions: breaking token renames or removals incr
 - **Osmosis, the generative engine of Membrane, has a name and a guide.** A question, a material or an idea comes in, and what crosses over becomes the form. The [guide](docs/composition/osmosis.md) says what can come in, the three steps and what stays the same, and connects the seven roots, the visuals and the pieces agents compose on the spot. The vision, the README and the agent files introduce it.
 - **Two photographs that make a drawing.** On [its first page](examples/osmosis.html), colors that two photographs share cross in threads and draw the space between them. A color without a match stops on the way. Press a photograph to call a color, pull the middle, let light push the membrane or bring photographs of your own, which are read on the device. The same engine crosses the letters of two words. Both photographs stay whole.
 
+### Fixed
+
+- **The sun rests on the horizon.** In [the arc that becomes a sun](examples/art-direction.html#carrossel), the round ends of the line hung below the sun like two small feet. The sun now ends flat where the waves begin, in the drawing and in its exported image. The first Figure example draws the same arc and had the same feet, so its line now ends flat too. The arc alone and the umbrella of the carousel keep their round ends.
+- **A Figure can hold a checkbox.** Checking a box inside a view counted as choosing the first reading, so every other view disappeared. Only radios choose now. Markup stays the same.
+- **The opening keeps its pace in minified CSS.** The showcase read `1600ms` as a number without its unit. Built with a tool that writes `1.6s`, the crossing would end before anyone saw it. The [motion section](DESIGN-SYSTEM.md) now explains how to read a duration in a script.
+- **The release guide no longer suggests `membrane.min.css`.** The minifier jsDelivr uses doesn't understand `@starting-style`. It drops the color behind an open dialog and takes the components after Toast out of their layer. Link `membrane.css`.
+- **Agents that load everything at once get Osmosis too.** `llms-full.txt` had every composition guide except that one.
+
 ## [3.3.0] — 2026-12-26
 
 Every component now grows from a root, something a person does, and all seven roots can be played with. The library gains Figure and radio pills. Classes, tokens and behaviors keep their names, so existing 3.x integrations need no markup changes. The chosen pill tab looks different: it is now teal.

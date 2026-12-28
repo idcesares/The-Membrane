@@ -79,3 +79,21 @@ test("check each rendered export at native size", async ({ page, request }) => {
   expect(pdf.subarray(0, 5).toString()).toBe("%PDF-");
   expect(pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)).toHaveLength(2);
 });
+
+test("the sun rests on the horizon, with nothing hanging below it", async ({ page }) => {
+  await page.goto(path);
+  const below = await page.locator('a[download][href$="sun.png"]').evaluate(async (link) => {
+    const image = new Image();
+    image.src = link.href;
+    await image.decode();
+    const canvas = Object.assign(document.createElement("canvas"), { width: image.naturalWidth, height: image.naturalHeight });
+    const context = canvas.getContext("2d");
+    context.drawImage(image, 0, 0);
+    // The horizon is at 276 of 500, and the arc's stroke used to reach 6.5 further.
+    const { data } = context.getImageData(0, 747, canvas.width, 20);
+    let warm = 0;
+    for (let i = 0; i < data.length; i += 4) if (data[i] > 150 && data[i + 2] < 90) warm += 1;
+    return warm;
+  });
+  expect(below).toBe(0);
+});

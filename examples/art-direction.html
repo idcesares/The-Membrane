@@ -137,8 +137,12 @@
         <figure>
           <div id="sun" class="board portrait" aria-hidden="true">
             <svg viewBox="0 0 400 500">
-              <path class="warm-fill" d="M64 276C79 87 317 80 336 276Z"/>
-              <use href="#arc"/>
+              <!-- The sun ends flat on the horizon. The arc's round ends would hang below it. -->
+              <clipPath id="above-horizon"><path d="M0 0H400V276H0Z"/></clipPath>
+              <g clip-path="url(#above-horizon)">
+                <path class="warm-fill" d="M64 276C79 87 317 80 336 276Z"/>
+                <use href="#arc"/>
+              </g>
               <g class="cool-stroke" stroke-width="6" fill="none">
                 <path id="swell" d="M-20 280 Q34 260 90 280T200 280T310 280T420 280"/>
                 <use href="#swell" y="16"/><use href="#swell" y="32"/><use href="#swell" y="48"/>

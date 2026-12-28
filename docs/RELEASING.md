@@ -44,7 +44,7 @@ jsDelivr resolves tags as semver, so after the first tag these URLs work:
 
 `v2.2.0` was the first identifiable release tag; `v3.3.0` is the current one. jsDelivr accepts `@3.3.0` (and `@3`, which resolves to the latest `3.x.y` tag). Public snippets use the exact release so they do not follow the default branch.
 
-Append `.min.css` / `.min.js` to any file for jsDelivr's minified copy: `membrane.min.css`, `components/membrane.min.js`.
+Link `membrane.css` as it is. jsDelivr can also answer `membrane.min.css` with a copy it minifies itself, but don't publish that address. clean-css 5.3.3 doesn't understand `@starting-style`: it drops the dialog backdrop's base rule and closes `@layer components` in the middle of Toast, so the components after it leave the layer. To serve less, minify in your own build with a tool that knows current CSS, such as Lightning CSS or esbuild. `components/membrane.min.js` is fine.
 
 The pins name the tag the release commit is about to receive, so they resolve as soon as the tag is pushed. Between that commit and the push they 404; push the tag right after merging.
 

@@ -28,6 +28,21 @@ test("the opening crosses once, rests and can be replayed", async ({ page }) => 
   await expect(trace).toHaveCSS("opacity", "0");
 });
 
+test("the crossing keeps its pace when a minifier writes the duration in seconds", async ({ page }) => {
+  await page.route("**/*.css", async (route) => {
+    const response = await route.fetch();
+    await route.fulfill({ response, body: (await response.text()).replace(/(--duration-loop:\s*)1600ms/g, "$11.6s") });
+  });
+  await page.clock.install({ time: new Date("2026-01-01T00:00:00Z") });
+  await page.clock.pauseAt(new Date("2026-01-01T00:00:01Z"));
+  await page.goto("/");
+  const trace = page.locator(".opening__art svg");
+  expect(await trace.evaluate((el) => getComputedStyle(el).getPropertyValue("--duration-loop").trim())).toBe("1.6s");
+  await page.getByRole("button", { name: "Trace the crossing" }).press("Enter");
+  await page.clock.runFor(600);
+  await expect(trace).toHaveCSS("opacity", "1");
+});
+
 test("tracing by hand is reversible and holds the chosen position", async ({ page }) => {
   await page.goto("/#artwork");
   const study = page.locator("#liveness");

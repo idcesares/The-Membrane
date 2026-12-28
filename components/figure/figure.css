@@ -1,6 +1,7 @@
 /* Figure — a drawing with its caption, and room for one question that
    changes it. The first radio shows every data-view="1", the second every
-   data-view="2", up to five. Anything without data-view always stays. */
+   data-view="2", up to five. Anything without data-view always stays. Only
+   radios choose, so a view can hold a checkbox of its own. */
 
 .mp-figure {
   --mp-figure-bg: var(--color-bg-primary);
@@ -57,11 +58,11 @@
   line-height: var(--leading-small);
 }
 
-.mp-figure:has(label:nth-of-type(1) > :checked) [data-view]:not([data-view="1"]),
-.mp-figure:has(label:nth-of-type(2) > :checked) [data-view]:not([data-view="2"]),
-.mp-figure:has(label:nth-of-type(3) > :checked) [data-view]:not([data-view="3"]),
-.mp-figure:has(label:nth-of-type(4) > :checked) [data-view]:not([data-view="4"]),
-.mp-figure:has(label:nth-of-type(5) > :checked) [data-view]:not([data-view="5"]) {
+.mp-figure:has(label:nth-of-type(1) > [type="radio"]:checked) [data-view]:not([data-view="1"]),
+.mp-figure:has(label:nth-of-type(2) > [type="radio"]:checked) [data-view]:not([data-view="2"]),
+.mp-figure:has(label:nth-of-type(3) > [type="radio"]:checked) [data-view]:not([data-view="3"]),
+.mp-figure:has(label:nth-of-type(4) > [type="radio"]:checked) [data-view]:not([data-view="4"]),
+.mp-figure:has(label:nth-of-type(5) > [type="radio"]:checked) [data-view]:not([data-view="5"]) {
   visibility: hidden;
 }
 

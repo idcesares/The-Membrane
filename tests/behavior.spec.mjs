@@ -406,6 +406,18 @@ test("figure: each choice shows its own drawing and sentence, and nothing moves"
   expect(await height()).toBeCloseTo(before, 1);
 });
 
+test("figure: a checked box inside a view leaves the choice alone", async ({ page }) => {
+  const figure = page.locator("#component-figure .mp-figure").first();
+  await figure.locator(".mp-figure__art").evaluate((art) => {
+    art.insertAdjacentHTML("beforeend", '<label class="mp-choice"><input class="mp-checkbox" type="checkbox" checked> Keep it</label>');
+  });
+  await expect(figure.getByRole("checkbox", { name: "Keep it" })).toBeChecked();
+  await expect(figure.getByText("a sun going down")).toBeVisible();
+  await figure.getByText("Rain", { exact: true }).click();
+  await expect(figure.getByText("the same arc is an umbrella")).toBeVisible();
+  await expect(figure.getByText("a sun going down")).toBeHidden();
+});
+
 test("figure: the choice works without JavaScript", async ({ browser }) => {
   const page = await browser.newPage({ javaScriptEnabled: false });
   await page.goto("/reference/figure.html");
