@@ -1226,7 +1226,7 @@ For complete pieces, use the [composition guide](docs/composition/README.md) and
 
 > **Companion Documents:**
 > - `PROFILE.md` — factual identity and current biographical claims.
-> - `VOICE.md` — observed writing behavior, evidence classes and register adaptation.
+> - `VOICE.md` — writing rules, register adaptation and evidence classes.
 > - `BRAND-VOICE.md` — public-brand application layer.
 
 ---

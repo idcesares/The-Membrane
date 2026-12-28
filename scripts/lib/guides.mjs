@@ -32,8 +32,8 @@ const guides = new Map([
   ["docs/accessibility/README.md", "accessibility"],
 ]);
 
-// The guides are English documents that quote Portuguese (observed writing,
-// bilingual examples, pt-BR bios). Mark each Portuguese paragraph, list item
+// The guides are English documents that quote Portuguese (bilingual
+// examples, pt-BR bios). Mark each Portuguese paragraph, list item
 // or table cell with lang="pt-BR" (WCAG 3.1.2) so screen readers switch
 // pronunciation. Markdown escapes HTML, so the source cannot say it; a
 // block counts as Portuguese when its function words clearly outnumber
@@ -42,7 +42,7 @@ const PT_WORDS = /(?<!\p{L})(?:não|é|são|uma|para|com|que|como|isso|essa|esse
 const EN_WORDS = /(?<!\p{L})(?:the|and|of|to|is|in|that|it|for|with|as|on|are|this|be|by|or|an)(?!\p{L})/giu;
 
 export function isPortuguese(html) {
-  const text = html.replace(/<[^>]+>/g, " ").replace(/\[redacted\]/g, " ");
+  const text = html.replace(/<[^>]+>/g, " ");
   const pt = (text.match(PT_WORDS) || []).length;
   const en = (text.match(EN_WORDS) || []).length;
   return pt >= 2 && pt > en * 1.5;

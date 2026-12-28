@@ -54,6 +54,10 @@ requireText("VOICE.md", "OBSERVED");
 requireText("VOICE.md", "APPROVED");
 requireText("VOICE.md", "ILLUSTRATIVE");
 
+for (const file of ["VOICE.md", "BRAND-VOICE.md"]) {
+  forbid(file, /\*\*OBSERVED\*\*\s*\n+\s*[>|]/, "Isaac's own writing is kept outside this repository; publish an ILLUSTRATIVE example instead");
+}
+
 requireText("BRAND-VOICE.md", "Researcher · Educator · Developer");
 requireText("BRAND-VOICE.md", "PROFILE.md");
 requireText("BRAND-VOICE.md", "VOICE.md");

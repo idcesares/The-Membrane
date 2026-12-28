@@ -790,7 +790,7 @@ Rules for generating UI with this system:
 - [Brand marks](DESIGN-SYSTEM.md#103-files): outlined SVG wordmark and \`dc\` monogram in brand/ — use the files, never retype the name in Fraunces
 - [Vision](docs/VISION.md): why Membrane exists, Computational Humanism and the review question every piece answers
 - [Profile](PROFILE.md): factual identity and current biographical claims — authority for what is true about Isaac
-- [Voice](VOICE.md): observed writing behavior, evidence classes and register adaptation
+- [Voice](VOICE.md): writing rules, register adaptation and evidence classes
 - [Brand voice](BRAND-VOICE.md): public-facing brand application
 - [Design system specification](DESIGN-SYSTEM.md): principles, color, type, spacing, motion, dark mode, accessibility and interface behavior
 - [Token source (DTCG JSON)](tokens/membrane.tokens.json): every token with descriptions; the only file with authority over values
