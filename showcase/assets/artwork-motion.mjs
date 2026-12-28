@@ -40,7 +40,9 @@ function trace(canvas, slider) {
   const title = button.textContent;
   let frame, drawing, lines, rings;
   let held = false;
-  const duration = parseFloat(getComputedStyle(canvas).getPropertyValue("--duration-loop"));
+  // A minifier can write 1600ms as 1.6s, so read the unit too.
+  const loop = getComputedStyle(canvas).getPropertyValue("--duration-loop");
+  const duration = parseFloat(loop) * (/[\d.]s/i.test(loop) ? 1000 : 1);
 
   function reset() {
     cancelAnimationFrame(frame);

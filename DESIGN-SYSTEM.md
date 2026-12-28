@@ -599,6 +599,8 @@ The HTML/CSS implementation is [`components/chart`](components/chart/README.md);
 | `--duration-slower` | `600ms` | Page-level changes: theme crossfade, view transitions. Stays `150ms` under reduced motion |
 | `--duration-loop` | `1600ms` | Base interval for indefinite loaders. The indeterminate bar uses one interval, the spinner turns in half an interval, and the skeleton fades over two. The interval stays the same under reduced motion |
 
+**Reading a duration in a script.** Read the unit along with the number. A build that minifies CSS can serve `600ms` as `.6s`, and `parseFloat` then gives 0.6, so the movement ends before anyone sees it. That happens only in production, because the development server leaves the CSS alone. `getComputedStyle(element).transitionDuration` always answers in seconds, which is what `membrane.js` relies on.
+
 ### 8.3 Easing
 
 | Token | Value | Usage |

@@ -93,7 +93,7 @@
         <path stroke="var(--color-text-primary)" d="M160 52v84a13 13 0 0 1-26 0"/>
         <path stroke="var(--color-digital-text)" d="M58 22l-8 19M98 14l-8 19M226 14l-8 19M268 24l-8 19M70 78l-8 19M256 82l-8 19M88 126l-8 19M244 130l-8 19"/>
       </g>
-      <path stroke="var(--color-human-text)" d="M110 100a50 50 0 0 1 100 0"/>
+      <path stroke="var(--color-human-text)" stroke-linecap="butt" d="M110 100a50 50 0 0 1 100 0"/>
     </svg>
   </div>
   <div class="mp-figure__reading" aria-live="polite">
@@ -126,7 +126,7 @@
         &lt;path stroke=&quot;var(--color-text-primary)&quot; d=&quot;M160 52v84a13 13 0 0 1-26 0&quot;/&gt;
         &lt;path stroke=&quot;var(--color-digital-text)&quot; d=&quot;M58 22l-8 19M98 14l-8 19M226 14l-8 19M268 24l-8 19M70 78l-8 19M256 82l-8 19M88 126l-8 19M244 130l-8 19&quot;/&gt;
       &lt;/g&gt;
-      &lt;path stroke=&quot;var(--color-human-text)&quot; d=&quot;M110 100a50 50 0 0 1 100 0&quot;/&gt;
+      &lt;path stroke=&quot;var(--color-human-text)&quot; stroke-linecap=&quot;butt&quot; d=&quot;M110 100a50 50 0 0 1 100 0&quot;/&gt;
     &lt;/svg&gt;
   &lt;/div&gt;
   &lt;div class=&quot;mp-figure__reading&quot; aria-live=&quot;polite&quot;&gt;
@@ -234,7 +234,7 @@
 <h3 id="guide-when-not-to-use">When not to use</h3>
 <ul><li>Panels with separate content → <a href="tabs.html">Tabs</a>.</li><li>Quantities → <a href="chart.html">Chart</a>.</li><li>An image inside a long article → a plain <code>&lt;figure&gt;</code> in <a href="prose.html">Prose</a>.</li><li>Two questions at once, such as a title and a format → compose it on the page.</li></ul>
 <h3 id="guide-how-a-choice-reaches-the-drawing">How a choice reaches the drawing</h3>
-<p>Put radio <a href="choice.html">pills</a> in the figure. The first one shows everything marked <code>data-view=&quot;1&quot;</code>, the second <code>data-view=&quot;2&quot;</code>, up to five. Whatever has no <code>data-view</code> stays in place through every choice, which is how a reader sees what didn’t change.</p>
+<p>Put radio <a href="choice.html">pills</a> in the figure. The first one shows everything marked <code>data-view=&quot;1&quot;</code>, the second <code>data-view=&quot;2&quot;</code>, up to five. Whatever has no <code>data-view</code> stays in place through every choice, which is how a reader sees what didn’t change. A view can hold a checkbox of its own, since only radios choose.</p>
 <h3 id="guide-the-root-and-what-grows-from-it">The root, and what grows from it</h3>
 <p>A figure is for looking and reading at once. The drawing shows, the caption says, and one question can change them both.</p>
 <p>What if the drawing came out of the sentence? Touch <em>window</em> and a window is drawn, line by line. What if the caption belonged to whoever is looking?</p>

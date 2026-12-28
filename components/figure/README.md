@@ -26,7 +26,7 @@ The figure knows nothing about what you draw. It gives the parts a place and con
 
 ## How a choice reaches the drawing
 
-Put radio [pills](../choice/README.md#pills-tabs-or-tags) in the figure. The first one shows everything marked `data-view="1"`, the second `data-view="2"`, up to five. Whatever has no `data-view` stays in place through every choice, which is how a reader sees what didn’t change.
+Put radio [pills](../choice/README.md#pills-tabs-or-tags) in the figure. The first one shows everything marked `data-view="1"`, the second `data-view="2"`, up to five. Whatever has no `data-view` stays in place through every choice, which is how a reader sees what didn’t change. A view can hold a checkbox of its own, since only radios choose.
 
 ## The root, and what grows from it
 
@@ -60,7 +60,7 @@ What if the drawing came out of the sentence? Touch *window* and a window is dra
         <path stroke="var(--color-text-primary)" d="M160 52v84a13 13 0 0 1-26 0"/>
         <path stroke="var(--color-digital-text)" d="M58 22l-8 19M98 14l-8 19M226 14l-8 19M268 24l-8 19M70 78l-8 19M256 82l-8 19M88 126l-8 19M244 130l-8 19"/>
       </g>
-      <path stroke="var(--color-human-text)" d="M110 100a50 50 0 0 1 100 0"/>
+      <path stroke="var(--color-human-text)" stroke-linecap="butt" d="M110 100a50 50 0 0 1 100 0"/>
     </svg>
   </div>
   <div class="mp-figure__reading" aria-live="polite">
