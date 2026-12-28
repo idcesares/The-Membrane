@@ -166,3 +166,17 @@ test("the passage can be pulled by hand, and then everything rests", async ({ pa
   await page.waitForTimeout(400);
   expect(await drawing.innerHTML()).toBe(before);
 });
+
+test("the film waits for a press, and brings captions and a copy to keep", async ({ page, request }) => {
+  await page.goto(url);
+  const film = page.locator(".osmosis-film video");
+  expect(await film.evaluate(v => v.controls && v.paused && !v.autoplay && !v.loop && v.preload === "none")).toBe(true);
+  await expect(page.locator(`a[download][href="${await film.getAttribute("src")}"]`)).toBeVisible();
+  for (const address of await film.evaluate(v => [v.src, v.poster])) {
+    expect((await request.head(address)).ok(), address).toBe(true);
+  }
+  for (const lang of ["en", "pt-BR"]) {
+    const track = await request.get(await film.locator(`track[srclang="${lang}"]`).evaluate(el => el.src));
+    expect(await track.text()).toMatch(/^WEBVTT[\s\S]+-->/);
+  }
+});

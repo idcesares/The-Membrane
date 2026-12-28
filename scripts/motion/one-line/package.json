@@ -1,0 +1,12 @@
+{
+  "name": "membrane-film-one-line",
+  "private": true,
+  "type": "module",
+  "description": "Renders the film One line. Not part of the library.",
+  "license": "MIT",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "d3-contour": "^4.0.3",
+    "opentype.js": "^2.0.2"
+  }
+}

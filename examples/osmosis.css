@@ -30,7 +30,11 @@
 .osmosis-engine > div { padding-inline-start: var(--space-4); border-inline-start: 3px solid var(--color-human-text); }
 .osmosis-engine dt { color: var(--color-human-text); font-weight: var(--weight-semibold); }
 .osmosis-engine dd { margin: 0; min-height: 2lh; }
+.osmosis-film { display: grid; gap: var(--space-6); align-items: center; padding-block: var(--space-8); border-block: var(--border-default); }
+.osmosis-film video { display: block; width: 100%; max-width: 27rem; height: auto; margin-inline: auto; border: var(--border-default); background-color: var(--color-bg-secondary); }
+.osmosis-film .mp-link { display: inline-flex; align-items: center; min-height: var(--size-touch-target); }
 @media (width >= 48rem) {
+  .osmosis-film { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--space-12); }
   .osmosis-columns { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--space-12); }
   .osmosis-page .osmosis-status { min-height: 1lh; }
 }
