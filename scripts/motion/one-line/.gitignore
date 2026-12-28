@@ -1,0 +1,7 @@
+node_modules/
+fontes/
+partes/
+eventos.json
+*.mp4
+*.wav
+*.png

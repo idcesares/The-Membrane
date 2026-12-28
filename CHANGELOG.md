@@ -11,6 +11,7 @@ Versioning follows semantic conventions: breaking token renames or removals incr
 
 - **Osmosis, the generative engine of Membrane, has a name and a guide.** A question, a material or an idea comes in, and what crosses over becomes the form. The [guide](docs/composition/osmosis.md) says what can come in, the three steps and what stays the same, and connects the seven roots, the visuals and the pieces agents compose on the spot. The vision, the README and the agent files introduce it.
 - **Two photographs that make a drawing.** On [its first page](examples/osmosis.html), colors that two photographs share cross in threads and draw the space between them. A color without a match stops on the way. Press a photograph to call a color, pull the middle, let light push the membrane or bring photographs of your own, which are read on the device. The same engine crosses the letters of two words. Both photographs stay whole.
+- **One line, all the way through.** [A 34-second film](examples/osmosis.html#osmosis-film-title) on the Osmosis page follows one line through a sun, an umbrella, a path, a sentence and a map. The [guide](docs/composition/osmosis.md#a-film-made-this-way) says what crosses and what waits. The film and the code that draws it stay out of the installed package.
 
 ### Changed
 
