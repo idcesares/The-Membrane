@@ -16,6 +16,7 @@ Versioning follows semantic conventions: breaking token renames or removals incr
 ### Changed
 
 - **The writing guide is shorter and starts from rules.** [Voice](VOICE.md) covers context, precision, registers and what to avoid. A draft and its finished version now show how context and sentence length work, in Portuguese and English. Every example in it is illustrative, and `check:verbal` keeps it that way.
+- **The writing guide covers the order of a text.** [Voice](VOICE.md#the-order-of-a-piece) now says how to arrange a piece: bring the person in early, tell it once, choose one proof. It ends with a quick check, reading only the first sentence of each paragraph.
 - **The license says what it covers.** Code, tokens, components, documentation and the artwork in `brand/visuals/` stay under MIT, and the fonts under their own OFL. Isaac's name, marks, portrait, photographs, the film on the Osmosis page and the texts that describe him are now listed as reserved in the [README](README.md#license). Releases up to 3.3.0 keep the terms they were published with.
 - **The package author links to a site** instead of an e-mail address.
 

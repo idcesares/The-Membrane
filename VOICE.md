@@ -48,6 +48,18 @@ A draft and a finished piece do different work. While drafting, keep the reasoni
 | Pensei em abrir com a foto do cais, porque é ela que explica as outras, ou pelo menos prepara o olhar para o que vem depois. | A foto do cais abre a série. Ela prepara o olhar para as outras. |
 | I was thinking of opening with the pier, since it explains the others, or at least gets the eye ready for what comes next. | The pier opens the series. It gets the eye ready for the rest. |
 
+### The order of a piece
+
+A text can use the right words and still sound assembled. Read the order as carefully as the sentences.
+
+- **Bring the person in early.** When a source has a part only its author could tell, let the rest follow from it. Don't save it for the end.
+- **Tell it once.** A list followed by paragraphs that say the same thing is two drafts. Keep the one that carries the reason.
+- **Choose one proof.** A file, a command and a number in a row read like documentation. In a post, one of them is enough, with the reason it matters.
+- **Let the subject decide how many.** Groups of three in every paragraph are a habit. Two examples are fine, and so is one.
+- **Stop when the thought is complete.** Cut a last sentence that repeats the paragraph as a lesson.
+
+Before handing it over, read only the first sentence of each paragraph, in order. Each should have a reason to come after the one before. If the paragraphs could trade places, look again.
+
 ## 3. Precision and uncertainty
 
 Qualifiers often carry epistemic meaning. `Acho`, `talvez`, `considerando`, `pode` and equivalents are useful when they express real uncertainty, exploration or openness to another reading.
