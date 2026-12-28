@@ -527,7 +527,10 @@ The code, tokens, components, documentation and the artwork in `brand/visuals/` 
 | Fonts in `fonts/` | [SIL Open Font License 1.1](fonts/OFL-Fraunces.txt), in the `OFL-*.txt` files beside them |
 | Isaac D'Césares' name, wordmark and monogram (`brand/idcesares-*`) | All rights reserved |
 | His portrait and photographs, and every image that includes them | All rights reserved |
+| The film [One line, all the way through](examples/osmosis.html): the video and its cover frame (`showcase/assets/idcesares-film-one-line-pt.mp4` and `showcase/assets/idcesares-film-one-line-poster.jpg`) | All rights reserved |
 | `PROFILE.md`, `VOICE.md` and `BRAND-VOICE.md`, which describe him | All rights reserved |
+
+The code that draws the film, in `scripts/motion/one-line/`, stays under MIT.
 
 Building something of your own with Membrane? Bring your own name, images and voice. To use one of the reserved parts, [ask first](https://github.com/idcesares/The-Membrane/issues).
 
