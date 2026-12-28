@@ -33,74 +33,22 @@ Before choosing a format, finish this thought privately in your own words. **Wha
 
 Let the thought run across sentences. A longer sentence can hold two readings together until the distinction becomes clear. A short one can give it room. Keep a question when its answer is genuinely open. Let a piece end on a detail when another sentence would explain away the pleasure of noticing it.
 
-## 2. Common reasoning movement
+## 2. Context and sentence length
 
-A recurring pattern is:
+- Give enough context to prevent the wrong interpretation, then get to the point. When the reader already shares that context, start with the action.
+- Bring in the qualification that changes the reading before you assign responsibility.
+- Let sentence length follow the thought. A distinction may need a long sentence. When there is nothing left to resolve, one line is enough.
 
-> **context → nuance → intention → action**
+A draft and a finished piece do different work. While drafting, keep the reasoning visible, with its qualifiers and restarts, because the thought is still being calibrated. In the finished piece, take out the branches the reader doesn't need and keep the nuance that changes the meaning.
 
-This is a tendency, not a template. When context is already understood, Isaac often collapses directly to the action.
+**ILLUSTRATIVE** · A fictional note about a series of photographs.
 
-**OBSERVED**
+| Draft | Finished |
+| --- | --- |
+| Pensei em abrir com a foto do cais, porque é ela que explica as outras, ou pelo menos prepara o olhar para o que vem depois. | A foto do cais abre a série. Ela prepara o olhar para as outras. |
+| I was thinking of opening with the pier, since it explains the others, or at least gets the eye ready for what comes next. | The pier opens the series. It gets the eye ready for the rest. |
 
-> “Eu entendo, mas [redacted] não participaram da reunião. As informações sobre [redacted] estavam [redacted], mas [redacted] acabou realmente estruturando essa organização.”
-
-The sentence establishes context, introduces the relevant qualification and avoids assigning responsibility too quickly.
-
-**OBSERVED**
-
-> “A ideia é como podemos apoiar [redacted] e mitigar essa questão operacional.”
-
-Once the context exists, the writing moves quickly to intent and action.
-
-## 3. Sentence behavior
-
-There are two modes that should not be confused.
-
-### Cognitive draft
-
-During exploration, reasoning remains visible. Sentences may be long, iterative and self-correcting. Parentheses, qualifiers and small restarts are normal because the thought is being calibrated while it is expressed.
-
-**OBSERVED**
-
-> “Resta também falarmos um pouco, acho, talvez em um slide, sobre [redacted]. Eu sei que a gente colocou isso como [redacted], mas acho que vale a pena falar sobre [redacted], que justamente traz a diferença...”
-
-Do not reproduce the hesitations mechanically. Preserve what they are doing: testing emphasis, confidence and framing.
-
-### Finished artifact
-
-In final communication, unnecessary branches are removed while meaningful nuance remains. When there is no ambiguity to resolve, the result can be extremely short.
-
-**OBSERVED**
-
-> “Bom dia, [redacted]. Aulas lançadas. Att. Isaac”
-
-Sentence length follows cognitive load, not a fixed brand rhythm.
-
-## 4. Lexical tendencies
-
-Words and structures that recur naturally include:
-
-- ideia;
-- proposta;
-- processo;
-- estrutura;
-- organização;
-- contexto;
-- camada;
-- mapear;
-- apoiar;
-- considerar;
-- principalmente;
-- justamente;
-- realmente;
-- acho;
-- talvez;
-- “a ideia é”.
-
-These are observations, not ingredients. Do not sprinkle them into generated prose to simulate personality.
-
-## 5. Precision and uncertainty
+## 3. Precision and uncertainty
 
 Qualifiers often carry epistemic meaning. `Acho`, `talvez`, `considerando`, `pode` and equivalents are useful when they express real uncertainty, exploration or openness to another reading.
 
@@ -108,7 +56,7 @@ Qualifiers often carry epistemic meaning. `Acho`, `talvez`, `considerando`, `pod
 
 Remove hedging when it merely hides a conclusion. Keep it when it accurately represents the state of the reasoning.
 
-## 6. Registers
+## 4. Registers
 
 Choose by the relationship with the reader and the purpose of this particular piece. The same person can be looking, deciding, making or simply keeping in touch. The professional settings below are applications of that judgment.
 
@@ -166,7 +114,7 @@ Allow spoken rhythm, relationship cues, parentheses and occasional humor. Use on
 
 The copy about a local file needs proof that the copy exists. The caption needs an image that earns it. The recommendation needs a verified comparison. Keep the same care when the language becomes casual.
 
-## 7. What to avoid
+## 5. What to avoid
 
 The main anti-pattern is **abstraction without a referent**.
 
@@ -184,7 +132,7 @@ Also avoid:
 - sentimentality that exceeds the relationship or context;
 - over-polishing that removes natural thought and leaves a persona speaking instead of a person.
 
-## 8. Evidence model
+## 6. Evidence model
 
 Every example used to teach this voice belongs to one of three classes.
 
@@ -192,7 +140,7 @@ Every example used to teach this voice belongs to one of three classes.
 
 Text actually written by Isaac. It may be used as evidence of writing behavior.
 
-Published examples in this file keep that wording and replace names, internal systems, and non-public operational detail with `[redacted]`. Those brackets were not in the original text.
+Isaac's own writing is kept outside this repository. The examples published here are **ILLUSTRATIVE**.
 
 ### APPROVED
 
@@ -204,7 +152,7 @@ Fictional copy created only to demonstrate a principle. It may invent a neutral 
 
 > **Voice examples may invent scenarios. Biographical examples may never invent facts.**
 
-## 9. A compact instruction
+## 7. A compact instruction
 
 When a short system instruction is needed:
 

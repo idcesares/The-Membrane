@@ -169,7 +169,7 @@ The toolkit includes a framework-free CSS library, self-hosted fonts, accessible
 | [`fonts/`](fonts/) | **Self-hosted fonts** (SIL OFL): Fraunces, Instrument Sans, JetBrains Mono as variable woff2, plus `fonts.css` (generated from `fonts.json`, already inside `membrane.css`). |
 | [`brand/`](brand/) | **Brand marks** as outlined SVG: wordmark, compact, `dc` monogram, app icons. |
 | [`PROFILE.md`](PROFILE.md) | **Factual authority.** Current role, academic wording, public identity and explicit non-inferences. |
-| [`VOICE.md`](VOICE.md) | **Writing authority.** Observed voice, evidence classes and adaptive registers. |
+| [`VOICE.md`](VOICE.md) | **Writing authority.** Stable voice, adaptive registers and evidence classes. |
 | [`BRAND-VOICE.md`](BRAND-VOICE.md) | **Brand application.** How the voice is expressed publicly without inventing biography. |
 | [`DESIGN-SYSTEM.md`](DESIGN-SYSTEM.md) | **Visual/UI specification.** Principles, color, type, spacing, components, dark mode, accessibility. |
 | [`reference/`](reference/index.html) | **Generated component reference.** One page per component: live examples with their HTML, README guidance, classes, attributes, component tokens with light/dark values and the contrast pairs the build verified. |
@@ -520,7 +520,21 @@ Examples: `idcesares-logo-wordmark-primary.svg`, `idcesares-photo-speaking-heade
 
 ## License
 
-[MIT](LICENSE) — Isaac D'Césares
+The code, tokens, components, documentation and the artwork in `brand/visuals/` are under the [MIT License](LICENSE). These parts have terms of their own:
+
+| Part | Terms |
+| --- | --- |
+| Fonts in `fonts/` | [SIL Open Font License 1.1](fonts/OFL-Fraunces.txt), in the `OFL-*.txt` files beside them |
+| Isaac D'Césares' name, wordmark and monogram (`brand/idcesares-*`) | All rights reserved |
+| His portrait and photographs, and every image that includes them | All rights reserved |
+| The film [One line, all the way through](examples/osmosis.html): the video and its cover frame (`showcase/assets/idcesares-film-one-line-pt.mp4` and `showcase/assets/idcesares-film-one-line-poster.jpg`) | All rights reserved |
+| `PROFILE.md`, `VOICE.md` and `BRAND-VOICE.md`, which describe him | All rights reserved |
+
+The code that draws the film, in `scripts/motion/one-line/`, stays under MIT.
+
+Building something of your own with Membrane? Bring your own name, images and voice. To use one of the reserved parts, [ask first](https://github.com/idcesares/The-Membrane/issues).
+
+Releases up to 3.3.0 keep the terms they were published with.
 
 <br>
 

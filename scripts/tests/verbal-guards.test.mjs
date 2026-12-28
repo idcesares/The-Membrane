@@ -64,8 +64,8 @@ test("verbal guard requires the single membrane definition", async () => {
 });
 
 test("guide pages mark Portuguese blocks and leave English ones alone", () => {
-  assert.equal(isPortuguese("“A ideia é como podemos apoiar [redacted] e mitigar essa questão operacional.”"), true);
-  assert.equal(isPortuguese("Bom dia, [redacted]. Aulas lançadas. Att. Isaac"), true);
+  assert.equal(isPortuguese("A foto do cais abre a série. Ela prepara o olhar para as outras, e isso muda como a gente lê o resto."), true);
+  assert.equal(isPortuguese("Isso aqui me lembrou aquela nossa conversa. Olha a última foto que está na página."), true);
   assert.equal(isPortuguese("The street went on inside the glass, and the room stayed behind it."), false);
   assert.equal(isPortuguese("The apostrophe in D’Césares is a critical brand element."), false);
 });

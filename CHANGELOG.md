@@ -13,6 +13,12 @@ Versioning follows semantic conventions: breaking token renames or removals incr
 - **Two photographs that make a drawing.** On [its first page](examples/osmosis.html), colors that two photographs share cross in threads and draw the space between them. A color without a match stops on the way. Press a photograph to call a color, pull the middle, let light push the membrane or bring photographs of your own, which are read on the device. The same engine crosses the letters of two words. Both photographs stay whole.
 - **One line, all the way through.** [A 34-second film](examples/osmosis.html#osmosis-film-title) on the Osmosis page follows one line through a sun, an umbrella, a path, a sentence and a map. The [guide](docs/composition/osmosis.md#a-film-made-this-way) says what crosses and what waits. The film and the code that draws it stay out of the installed package.
 
+### Changed
+
+- **The writing guide is shorter and starts from rules.** [Voice](VOICE.md) covers context, precision, registers and what to avoid. A draft and its finished version now show how context and sentence length work, in Portuguese and English. Every example in it is illustrative, and `check:verbal` keeps it that way.
+- **The license says what it covers.** Code, tokens, components, documentation and the artwork in `brand/visuals/` stay under MIT, and the fonts under their own OFL. Isaac's name, marks, portrait, photographs, the film on the Osmosis page and the texts that describe him are now listed as reserved in the [README](README.md#license). Releases up to 3.3.0 keep the terms they were published with.
+- **The package author links to a site** instead of an e-mail address.
+
 ### Fixed
 
 - **The sun rests on the horizon.** In [the arc that becomes a sun](examples/art-direction.html#carrossel), the round ends of the line hung below the sun like two small feet. The sun now ends flat where the waves begin, in the drawing and in its exported image. The first Figure example draws the same arc and had the same feet, so its line now ends flat too. The arc alone and the umbrella of the carousel keep their round ends.

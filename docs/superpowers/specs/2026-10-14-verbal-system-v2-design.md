@@ -119,13 +119,9 @@ The stable characteristics are:
 - nuanced without becoming evasive;
 - direct when the context is already understood.
 
-### 5.3 Common reasoning structure
+### 5.3 Context before conclusion
 
-A common pattern in Isaac's writing is:
-
-> **context → nuance → intention → action**
-
-This is a tendency, not a mandatory template. Short operational messages may collapse directly to action.
+Give enough context to prevent the wrong interpretation. When it is already shared, go directly to the action.
 
 ### 5.4 Sentence behavior
 
@@ -136,28 +132,9 @@ The guide should explicitly capture the distinction between cognitive draft and 
 - When context is already shared, messages can become extremely short.
 - Sentence length should therefore follow cognitive load, not a fixed brand rhythm.
 
-### 5.5 Lexical tendencies
+### 5.5 Vocabulary
 
-Document recurring vocabulary that genuinely appears in Isaac's writing, including families such as:
-
-- ideia
-- proposta
-- processo
-- estrutura
-- organização
-- contexto
-- camada
-- mapear
-- apoiar
-- considerar
-- principalmente
-- justamente
-- realmente
-- acho
-- talvez
-- “a ideia é”
-
-These are observations, not mandatory keywords. Agents should not sprinkle them mechanically into generated copy.
+Words that recur in Isaac's writing are observations, not mandatory keywords. Agents should not sprinkle them mechanically into generated copy. The observations are kept with his own examples, outside this repository.
 
 ### 5.6 Precision and hedging
 

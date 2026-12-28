@@ -66,9 +66,9 @@ Add the factuality rules from the spec: no participation→leadership, ongoing s
 
 Document:
 - stable traits: human, reflective, precise, contextual, structurally minded, warm without excess, technically honest, nuanced, direct when shared context allows;
-- recurring structure: context → nuance → intention → action;
+- context before conclusion, and straight to the action when the context is shared;
 - cognitive-draft vs finished-artifact sentence behavior;
-- observed vocabulary families (`ideia`, `proposta`, `processo`, `estrutura`, `organização`, `contexto`, `camada`, `mapear`, `apoiar`, `considerar`, `principalmente`, `justamente`, `realmente`, `acho`, `talvez`, `a ideia é`);
+- recurring vocabulary as observation, never as required keywords (kept outside this repository);
 - epistemic hedging rule: confidence follows evidence;
 - register adaptations for institutional, academic, teaching, developer/technical, social/LinkedIn and informal/direct messages;
 - anti-patterns: abstraction without referent, generic AI/LinkedIn phrasing, excessive sloganization, repeated `not X, but Y`, forced enthusiasm, ceremonial corporate language, excessive em dashes, false certainty, excess sentimentality and persona-like over-polish.
